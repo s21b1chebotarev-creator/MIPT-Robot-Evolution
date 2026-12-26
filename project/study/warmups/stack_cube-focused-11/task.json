@@ -1,0 +1,32 @@
+{
+  "name": "stack_cube",
+  "env_id": "StackCube-v1",
+  "goal": "Stack the red cube on the green cube, release it, and let it settle.",
+  "scene": "stack",
+  "max_steps": 50,
+  "anchors": {
+    "red": "Center of the red cube's upper face at the start",
+    "green": "Center of the green cube's upper face, estimated from RGB-D"
+  },
+  "checks": {
+    "approach": "approach",
+    "grasp": "grip",
+    "lift": "grip",
+    "transfer": "target",
+    "place": "success"
+  },
+  "camera": {
+    "eye": [
+      0.56,
+      0.0,
+      0.44
+    ],
+    "target": [
+      0.0,
+      0.0,
+      0.02
+    ],
+    "size": 160,
+    "fov": 0.95
+  }
+}

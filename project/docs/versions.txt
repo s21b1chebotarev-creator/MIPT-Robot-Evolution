@@ -1,0 +1,11 @@
+mani_skill==3.0.1
+sapien==3.0.3
+gymnasium==1.4.0
+torch==2.16.0
+numpy==2.5.5
+scipy==1.18.1
+opencv-python==5.1.0.95
+imageio==2.38.2
+imageio-ffmpeg==0.8.2
+matplotlib==3.11.2
+Pillow==13.0.0

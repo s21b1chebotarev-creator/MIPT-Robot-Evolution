@@ -1,0 +1,14 @@
+{
+  "name": "pull_tool",
+  "env_id": "PullCubeTool-v1",
+  "goal": "Grasp the red L-shaped tool, put its hook beyond the blue cube, and pull the cube toward the Panda until it is inside the reachable region.",
+  "scene": "tool",
+  "max_steps": 100,
+  "camera": {"eye": [0.10, -0.20, 0.64], "target": [0.01, -0.055, 0.02], "size": 224, "fov": 1.3},
+  "anchors": {
+    "handle": "Grasp position on the near end of the tool handle",
+    "behind_cube": "Grasp TCP target with the hook slightly behind the far side of the blue cube",
+    "pulled": "Grasp TCP target after pulling along the world -X direction toward the robot"
+  },
+  "checks": {"approach": "approach", "grasp_tool": "grip", "lift": "grip", "position_hook": "target", "pull": "success"}
+}

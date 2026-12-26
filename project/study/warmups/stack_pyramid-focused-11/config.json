@@ -1,0 +1,57 @@
+{
+  "task": "stack_pyramid",
+  "env_id": "StackPyramid-v1",
+  "mode": "focused",
+  "search_seed": 11,
+  "provider": "ollama",
+  "model": "qwen3:4b-instruct",
+  "ollama_cpu_only": true,
+  "initial_source": "file",
+  "calls": 3,
+  "validate_every": 4,
+  "search_seeds": [
+    100,
+    101,
+    102,
+    103
+  ],
+  "validation_seeds": [
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207
+  ],
+  "test_seeds": [
+    300,
+    301,
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309,
+    310,
+    311,
+    312,
+    313,
+    314,
+    315,
+    316,
+    317,
+    318,
+    319
+  ],
+  "record_videos": true,
+  "packages": {
+    "mani_skill": "3.0.1",
+    "sapien": "3.0.3",
+    "torch": "2.16.0",
+    "numpy": "2.5.5"
+  }
+}

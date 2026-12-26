@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+runs/
+*.mp4
+!study/**/*.mp4
+!pairs/**/*.mp4
+results/
+!series/**/*.mp4

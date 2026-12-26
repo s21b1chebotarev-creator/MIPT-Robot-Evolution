@@ -1,0 +1,25 @@
+{
+  "name": "stack_pyramid",
+  "env_id": "StackPyramid-v1",
+  "goal": "Place the red cube beside the green cube. Stack the blue cube on both supports and release it.",
+  "scene": "pyramid",
+  "max_steps": 250,
+  "camera": {"eye": [0.56, 0.0, 0.44], "target": [0.0, 0.0, 0.02], "size": 160, "fov": 0.95},
+  "anchors": {
+    "red": "Center of the red cube's top face before it is moved",
+    "green": "Center of the green cube's top face",
+    "blue": "Center of the blue cube's top face before it is moved",
+    "red_base": "A point level with the top of the green cube, where the red cube should stand beside it",
+    "bridge": "The midpoint between the red and green supports, at the height of their tops. Local X runs along the line between the supports; local Y runs across it."
+  },
+  "checks": {
+    "approach_red": "approach",
+    "grasp_red": "grip",
+    "lift_red": "grip",
+    "place_base": "target",
+    "approach_blue": "approach",
+    "grasp_blue": "grip",
+    "lift_blue": "grip",
+    "place_top": "success"
+  }
+}

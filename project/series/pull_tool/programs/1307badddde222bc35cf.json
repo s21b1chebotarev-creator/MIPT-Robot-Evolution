@@ -1,0 +1,89 @@
+{
+  "approach": [
+    {
+      "anchor": "handle",
+      "offset": [
+        0,
+        0,
+        0.11
+      ],
+      "grip": 1,
+      "steps": 16,
+      "yaw": 0
+    }
+  ],
+  "grasp_tool": [
+    {
+      "anchor": "handle",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "grip": 1,
+      "steps": 11,
+      "yaw": 0
+    },
+    {
+      "anchor": "handle",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "grip": -1,
+      "steps": 8,
+      "yaw": 0
+    }
+  ],
+  "lift": [
+    {
+      "anchor": "handle",
+      "offset": [
+        0,
+        0,
+        0.13
+      ],
+      "grip": -1,
+      "steps": 8,
+      "yaw": 0
+    }
+  ],
+  "position_hook": [
+    {
+      "anchor": "behind_cube",
+      "offset": [
+        0,
+        0,
+        0.11
+      ],
+      "grip": -1,
+      "steps": 16,
+      "yaw": 0
+    },
+    {
+      "anchor": "behind_cube",
+      "offset": [
+        0.008,
+        0,
+        -0.008
+      ],
+      "grip": -1,
+      "steps": 12,
+      "yaw": 0
+    }
+  ],
+  "pull": [
+    {
+      "anchor": "pulled",
+      "offset": [
+        -0.02,
+        0,
+        0
+      ],
+      "grip": -1,
+      "steps": 26,
+      "yaw": 0
+    }
+  ]
+}

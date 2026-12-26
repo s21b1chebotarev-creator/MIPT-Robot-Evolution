@@ -1,0 +1,6 @@
+{"file": "900-initial.mp4", "seed": 900, "key": "6176a9c757b347b1b9de", "success": false, "steps": 97, "test_success": false}
+{"file": "900-selected.mp4", "seed": 900, "key": "e267aa9fb9ed5a2f4a3d", "success": true, "steps": 83, "test_success": true}
+{"file": "903-initial.mp4", "seed": 903, "key": "6176a9c757b347b1b9de", "success": false, "steps": 97, "test_success": false}
+{"file": "903-selected.mp4", "seed": 903, "key": "e267aa9fb9ed5a2f4a3d", "success": false, "steps": 97, "test_success": false}
+{"file": "901-initial.mp4", "seed": 901, "key": "6176a9c757b347b1b9de", "success": true, "steps": 78, "test_success": true}
+{"file": "901-selected.mp4", "seed": 901, "key": "e267aa9fb9ed5a2f4a3d", "success": true, "steps": 79, "test_success": true}

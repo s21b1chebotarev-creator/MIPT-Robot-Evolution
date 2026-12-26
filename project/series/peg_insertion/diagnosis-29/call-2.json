@@ -1,0 +1,18 @@
+{
+  "text": "\"insert_z\"",
+  "duration_s": 2.705,
+  "input_tokens": 100,
+  "output_tokens": 5,
+  "prompt": "Insert peg. align_mm: tolerance before feeding; advance_mm: feed step; probe_mm: circular recovery when jammed; stand_off: approach distance. Select one parameter for a four-value sweep. Success 5/6. Current overrides in mm: {'align_mm': 3}. TCP did not reach the waypoint or requested orientation Choices: probe_mm, stand_off, insert_y, insert_z, grasp_x, lift_z, advance_mm, approach_z",
+  "seed": 1501376964,
+  "eligible": [
+    "probe_mm",
+    "stand_off",
+    "insert_y",
+    "insert_z",
+    "grasp_x",
+    "lift_z",
+    "advance_mm",
+    "approach_z"
+  ]
+}

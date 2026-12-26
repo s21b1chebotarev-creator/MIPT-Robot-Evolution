@@ -1,0 +1,2 @@
+{"iteration": 0, "search_episodes": 4, "validation_episodes": 8, "simulator_episodes": 12, "model_calls": 0, "best_validation_success": 0.25, "best_id": 0}
+{"iteration": 3, "search_episodes": 12, "validation_episodes": 16, "simulator_episodes": 28, "model_calls": 3, "best_validation_success": 0.875, "best_id": 3}

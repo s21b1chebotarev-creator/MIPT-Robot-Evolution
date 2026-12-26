@@ -1,0 +1,12 @@
+{
+  "text": "\"stand_off\"",
+  "duration_s": 2.435,
+  "input_tokens": 81,
+  "output_tokens": 5,
+  "prompt": "Insert peg. align_mm: tolerance before feeding; advance_mm: feed step; probe_mm: circular recovery when jammed; stand_off: approach distance. Select one parameter for a four-value sweep. Success 3/6. Current overrides in mm: {}. Feed never started in 2 episodes. Check alignment tolerance or clearance. Choices: stand_off, align_mm",
+  "seed": 1485336377,
+  "eligible": [
+    "stand_off",
+    "align_mm"
+  ]
+}

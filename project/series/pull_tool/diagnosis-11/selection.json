@@ -1,0 +1,84 @@
+{
+  "winner": {
+    "id": 3,
+    "key": "5c43dd772a2461f56931",
+    "parent": 0,
+    "changes_mm": {
+      "hook_y": 8
+    },
+    "score": {
+      "successes": 5,
+      "total": 6,
+      "success_rate": 0.8333333333333334,
+      "progress": 0.9666666666666667,
+      "failures": [
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.0006,
+          "rotation_error_rad": 0.002,
+          "finger_opening_m": 0.0461,
+          "cube_travel_toward_robot_m": -0.0961
+        }
+      ]
+    },
+    "validation": {
+      "successes": 4,
+      "total": 8,
+      "success_rate": 0.5,
+      "progress": 0.875,
+      "failures": [
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.0023,
+          "rotation_error_rad": 0.005,
+          "finger_opening_m": 0.0462,
+          "cube_travel_toward_robot_m": 0.0047
+        },
+        {
+          "block": "position_hook",
+          "passed": false,
+          "detail": "TCP did not reach the waypoint or requested orientation",
+          "tcp_error_m": 0.0579,
+          "rotation_error_rad": 0.007,
+          "finger_opening_m": 0.0464
+        },
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.0026,
+          "rotation_error_rad": 0.005,
+          "finger_opening_m": 0.0462,
+          "cube_travel_toward_robot_m": 0.0046
+        },
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.0026,
+          "rotation_error_rad": 0.005,
+          "finger_opening_m": 0.0462,
+          "cube_travel_toward_robot_m": -0.0103
+        }
+      ]
+    },
+    "round": 1
+  },
+  "seed": 11,
+  "mode": "diagnosis",
+  "elapsed_s": 20.453,
+  "new_episodes": 24,
+  "choices": [
+    "hook_y",
+    "hook_x",
+    "hook_z"
+  ],
+  "mutations": 12,
+  "input_tokens": 264,
+  "output_tokens": 15,
+  "model_seconds": 7.5809999999999995
+}

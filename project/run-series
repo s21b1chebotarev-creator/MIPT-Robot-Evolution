@@ -1,0 +1,17 @@
+#!/bin/bash
+# Папка одного эксперимента. Готовые поиски и идентичные эпизоды используются повторно.
+set -eu
+cd "$(dirname "$0")"
+out=${1:-runs/series}
+for task in peg_insertion pull_tool; do
+    ./limited-run -m evolve.series "$task" --out "$out"
+done
+./limited-run -m evolve.series peg_insertion --contact-only --out "$out"
+./limited-run -m evolve.series_test freeze --out "$out"
+for task in peg_insertion pull_tool; do
+    ./limited-run -m evolve.series_test "$task" --out "$out"
+done
+./limited-run -m evolve.series_test report --out "$out"
+for task in peg_insertion pull_tool; do
+    ./limited-run -m evolve.series_video "$task" --out "$out"
+done

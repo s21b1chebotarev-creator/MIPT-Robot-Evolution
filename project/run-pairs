@@ -1,0 +1,13 @@
+#!/bin/bash
+# Независимая проверка замороженных кандидатов. Модель здесь не используется.
+set -eu
+cd "$(dirname "$0")"
+source_root=${1:-study}
+out=${2:-runs/pairs}
+for task in pull_tool peg_insertion stack_cube stack_pyramid; do
+    source="$source_root/$task-focused-11"
+    case "$task" in stack_*) source="$source_root/warmups/$task-focused-11";; esac
+    if test -f "$out/$task/complete"; then continue; fi
+    ./limited-run -m evolve.paired "$source" "$out/$task" --video
+    touch "$out/$task/complete"
+done

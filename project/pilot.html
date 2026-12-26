@@ -1,0 +1,33 @@
+<!doctype html><html lang="ru"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Panda · Результаты</title>
+<style>body{font:17px/1.5 system-ui,sans-serif;color:#142c40;background:#f6f7f6;max-width:970px;margin:auto;padding:3vw}
+h1,h2{line-height:1.15}h1{font-size:clamp(28px,5vw,46px)} a{color:#00675e}section{border-top:2px solid #becfce;margin-top:3em}
+table{width:100%;border-collapse:collapse;background:white}td,th{padding:.75em;text-align:right;border-bottom:1px solid #dfe4ea}
+td:first-child,th:first-child{text-align:left}figure{margin:0}figcaption{font-size:.87em}video{width:100%;background:#102030;display:block}
+.videos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1em}code{font-size:.9em;overflow-wrap:anywhere}
+@media(max-width:640px){.videos{grid-template-columns:1fr}td,th{padding:.4em;font-size:.81em}}</style>
+<p><a href="../index.html">← Основная серия</a></p><h1>Разминки и пилотный эксперимент</h1>
+<p>Здесь собраны предварительные результаты. В основной серии для вставки и крюка используются другие сцены и бюджет. Сравнивать проценты напрямую между сериями нельзя.</p><p>ManiSkill · Qwen3 4B · 20 сцен на задачу · seed 600–619</p>
+<p>Дополнительная проверка режима focused. При равной оценке на валидации учитываем долю успехов на поиске.
+Правило выбрано после первого эксперимента. Для проверки взяли новые сцены. На разминке специально внесены ошибки в укладку.</p>
+<table><tr><th>Задача</th><th>Старт</th><th>Итог</th><th>Выиграно / потеряно</th></tr><tr><td><a href="#stack_cube">Два кубика</a></td><td>0/20</td><td><b>13/20</b></td><td>+13 / −0</td></tr><tr><td><a href="#stack_pyramid">Пирамида из трёх кубиков</a></td><td>2/20</td><td><b>20/20</b></td><td>+18 / −0</td></tr><tr><td><a href="#peg_insertion">Вставка детали</a></td><td>9/20</td><td><b>9/20</b></td><td>+0 / −0</td></tr><tr><td><a href="#pull_tool">Кубик и крюк</a></td><td>13/20</td><td><b>16/20</b></td><td>+3 / −0</td></tr></table>
+<p>Последний столбец показывает, на скольких сценах неудача сменилась успехом и наоборот.
+Видео сняты отдельным повтором, в подписях указан фактический исход повтора.</p>
+<p><a href="../report.pdf">Научный отчёт</a> · <a href="study/results.csv">Первый эксперимент</a>
+· <a href="pairs/results.csv">Парный тест</a></p><section id="stack_cube"><h2>Два кубика</h2>
+<p>Кандидат №1. В исходном запуске победил №1.</p>
+<code>place[0].offset &nbsp; [0.03, 0, 0.027] → [0, 0, 0.027]</code><p><a href="pairs/stack_cube/best_program.json">Программа</a> ·
+<a href="pairs/stack_cube/pairs.jsonl">Все эпизоды</a> · <a href="study/warmups/stack_cube-focused-11/mutations.jsonl">Ответы Qwen</a></p>
+<div class="videos"><figure><video controls preload="metadata" src="pairs/stack_cube/initial-601.mp4"></video><figcaption>Старт · seed 601 · неудача · 50 шагов</figcaption></figure><figure><video controls preload="metadata" src="pairs/stack_cube/selected-601.mp4"></video><figcaption>Выбор поиска · seed 601 · успех · 46 шагов</figcaption></figure><figure><video controls preload="metadata" src="pairs/stack_cube/initial-600.mp4"></video><figcaption>Старт · seed 600 · неудача · 50 шагов</figcaption></figure><figure><video controls preload="metadata" src="pairs/stack_cube/selected-600.mp4"></video><figcaption>Выбор поиска · seed 600 · неудача · 50 шагов</figcaption></figure></div></section><section id="stack_pyramid"><h2>Пирамида из трёх кубиков</h2>
+<p>Кандидат №3. В исходном запуске победил №3.</p>
+<code>place_base[0].offset &nbsp; [0, 0, 0.11] → [0, 0.03, 0.11]<br>place_base[1].offset &nbsp; [0, 0, -0.016] → [0, 0.03, -0.016]<br>place_base[1].steps &nbsp; 14 → 15<br>place_base[2].steps &nbsp; 13 → 15<br>place_top[1].offset &nbsp; [0, 0.033, 0.024] → [0, 0, 0.024]</code><p><a href="pairs/stack_pyramid/best_program.json">Программа</a> ·
+<a href="pairs/stack_pyramid/pairs.jsonl">Все эпизоды</a> · <a href="study/warmups/stack_pyramid-focused-11/mutations.jsonl">Ответы Qwen</a></p>
+<div class="videos"><figure><video controls preload="metadata" src="pairs/stack_pyramid/initial-600.mp4"></video><figcaption>Старт · seed 600 · неудача · 224 шагов</figcaption></figure><figure><video controls preload="metadata" src="pairs/stack_pyramid/selected-600.mp4"></video><figcaption>Выбор поиска · seed 600 · успех · 213 шагов</figcaption></figure></div></section><section id="peg_insertion"><h2>Вставка детали</h2>
+<p>Кандидат №0. В исходном запуске победил №0.</p>
+<code>Осталась исходная программа.</code><p><a href="pairs/peg_insertion/best_program.json">Программа</a> ·
+<a href="pairs/peg_insertion/pairs.jsonl">Все эпизоды</a> · <a href="study/peg_insertion-focused-11/mutations.jsonl">Ответы Qwen</a></p>
+<div class="videos"><figure><video controls preload="metadata" src="pairs/peg_insertion/selected-602.mp4"></video><figcaption>Выбор поиска · seed 602 · успех · 83 шагов</figcaption></figure><figure><video controls preload="metadata" src="pairs/peg_insertion/selected-600.mp4"></video><figcaption>Выбор поиска · seed 600 · неудача · 100 шагов</figcaption></figure></div></section><section id="pull_tool"><h2>Кубик и крюк</h2>
+<p>Кандидат №1. В исходном запуске победил №0.</p>
+<code>position_hook[1].offset &nbsp; [0, 0, 0] → [0.004, 0, 0]</code><p><a href="pairs/pull_tool/best_program.json">Программа</a> ·
+<a href="pairs/pull_tool/pairs.jsonl">Все эпизоды</a> · <a href="study/pull_tool-focused-11/mutations.jsonl">Ответы Qwen</a></p>
+<div class="videos"><figure><video controls preload="metadata" src="pairs/pull_tool/initial-604.mp4"></video><figcaption>Старт · seed 604 · неудача · 97 шагов</figcaption></figure><figure><video controls preload="metadata" src="pairs/pull_tool/selected-604.mp4"></video><figcaption>Выбор поиска · seed 604 · успех · 79 шагов</figcaption></figure><figure><video controls preload="metadata" src="pairs/pull_tool/initial-600.mp4"></video><figcaption>Старт · seed 600 · успех · 86 шагов</figcaption></figure><figure><video controls preload="metadata" src="pairs/pull_tool/selected-600.mp4"></video><figcaption>Выбор поиска · seed 600 · успех · 87 шагов</figcaption></figure><figure><video controls preload="metadata" src="pairs/pull_tool/initial-609.mp4"></video><figcaption>Старт · seed 609 · неудача · 97 шагов</figcaption></figure><figure><video controls preload="metadata" src="pairs/pull_tool/selected-609.mp4"></video><figcaption>Выбор поиска · seed 609 · неудача · 97 шагов</figcaption></figure></div></section></html>

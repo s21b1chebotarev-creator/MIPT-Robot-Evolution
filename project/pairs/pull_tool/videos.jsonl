@@ -1,0 +1,6 @@
+{"file": "initial-600.mp4", "seed": 600, "success": true, "steps": 86}
+{"file": "selected-600.mp4", "seed": 600, "success": true, "steps": 87}
+{"file": "initial-609.mp4", "seed": 609, "success": false, "steps": 97}
+{"file": "selected-609.mp4", "seed": 609, "success": false, "steps": 97}
+{"file": "initial-604.mp4", "seed": 604, "success": false, "steps": 97}
+{"file": "selected-604.mp4", "seed": 604, "success": true, "steps": 79}

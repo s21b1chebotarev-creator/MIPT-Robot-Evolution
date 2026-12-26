@@ -1,0 +1,196 @@
+{
+  "task": "peg_insertion",
+  "mode": "baseline",
+  "provider": "ollama",
+  "initial_source": "file",
+  "search_seed": 11,
+  "winning_candidate": 0,
+  "baseline_seed_program": {
+    "successes": 3,
+    "total": 4,
+    "success_rate": 0.75,
+    "progress": 0.95,
+    "failures": [
+      {
+        "block": "insert",
+        "passed": false,
+        "detail": "The gripper did not finish aligning the peg before the insertion budget ran out.",
+        "tcp_error_m": 0.133,
+        "rotation_error_rad": 0.005,
+        "finger_opening_m": 0.039,
+        "fine_alignment_reached": false,
+        "tip_offset_before_correction_across_m": 0.0105,
+        "tip_offset_before_correction_vertical_m": -0.0079
+      }
+    ]
+  },
+  "winner_search": {
+    "successes": 3,
+    "total": 4,
+    "success_rate": 0.75,
+    "progress": 0.95,
+    "failures": [
+      {
+        "block": "insert",
+        "passed": false,
+        "detail": "The gripper did not finish aligning the peg before the insertion budget ran out.",
+        "tcp_error_m": 0.133,
+        "rotation_error_rad": 0.005,
+        "finger_opening_m": 0.039,
+        "fine_alignment_reached": false,
+        "tip_offset_before_correction_across_m": 0.0105,
+        "tip_offset_before_correction_vertical_m": -0.0079
+      }
+    ]
+  },
+  "validation": {
+    "successes": 4,
+    "total": 4,
+    "success_rate": 1.0,
+    "progress": 1.0,
+    "failures": []
+  },
+  "test": {
+    "successes": 4,
+    "total": 10,
+    "success_rate": 0.4,
+    "progress": 0.6399999999999999,
+    "failures": [
+      {
+        "block": "approach",
+        "passed": false,
+        "detail": "TCP did not reach the waypoint or requested orientation",
+        "tcp_error_m": 0.1344,
+        "rotation_error_rad": 0.487,
+        "finger_opening_m": 0.08
+      },
+      {
+        "block": "insert",
+        "passed": false,
+        "detail": "TCP stopped short during insertion; inspect alignment and clearance",
+        "tcp_error_m": 0.0704,
+        "rotation_error_rad": 0.026,
+        "finger_opening_m": 0.0376,
+        "fine_alignment_reached": true,
+        "tip_offset_before_correction_across_m": -0.0002,
+        "tip_offset_before_correction_vertical_m": -0.0018
+      },
+      {
+        "block": "insert",
+        "passed": false,
+        "detail": "TCP stopped short during insertion; inspect alignment and clearance",
+        "tcp_error_m": 0.1196,
+        "rotation_error_rad": 0.023,
+        "finger_opening_m": 0.0367,
+        "fine_alignment_reached": true,
+        "tip_offset_before_correction_across_m": -0.0145,
+        "tip_offset_before_correction_vertical_m": -0.0046
+      },
+      {
+        "block": "approach",
+        "passed": false,
+        "detail": "TCP did not reach the waypoint or requested orientation",
+        "tcp_error_m": 0.0942,
+        "rotation_error_rad": 0.005,
+        "finger_opening_m": 0.08
+      },
+      {
+        "block": "insert",
+        "passed": false,
+        "detail": "The gripper did not finish aligning the peg before the insertion budget ran out.",
+        "tcp_error_m": 0.1241,
+        "rotation_error_rad": 0.006,
+        "finger_opening_m": 0.0451,
+        "fine_alignment_reached": false,
+        "tip_offset_before_correction_across_m": 0.0117,
+        "tip_offset_before_correction_vertical_m": -0.0083
+      },
+      {
+        "block": "approach",
+        "passed": false,
+        "detail": "TCP did not reach the waypoint or requested orientation",
+        "tcp_error_m": 0.1199,
+        "rotation_error_rad": 0.021,
+        "finger_opening_m": 0.08
+      }
+    ]
+  },
+  "initial_test": {
+    "successes": 4,
+    "total": 10,
+    "success_rate": 0.4,
+    "progress": 0.6399999999999999,
+    "failures": [
+      {
+        "block": "approach",
+        "passed": false,
+        "detail": "TCP did not reach the waypoint or requested orientation",
+        "tcp_error_m": 0.1344,
+        "rotation_error_rad": 0.487,
+        "finger_opening_m": 0.08
+      },
+      {
+        "block": "insert",
+        "passed": false,
+        "detail": "TCP stopped short during insertion; inspect alignment and clearance",
+        "tcp_error_m": 0.0704,
+        "rotation_error_rad": 0.026,
+        "finger_opening_m": 0.0376,
+        "fine_alignment_reached": true,
+        "tip_offset_before_correction_across_m": -0.0002,
+        "tip_offset_before_correction_vertical_m": -0.0018
+      },
+      {
+        "block": "insert",
+        "passed": false,
+        "detail": "TCP stopped short during insertion; inspect alignment and clearance",
+        "tcp_error_m": 0.1196,
+        "rotation_error_rad": 0.023,
+        "finger_opening_m": 0.0367,
+        "fine_alignment_reached": true,
+        "tip_offset_before_correction_across_m": -0.0145,
+        "tip_offset_before_correction_vertical_m": -0.0046
+      },
+      {
+        "block": "approach",
+        "passed": false,
+        "detail": "TCP did not reach the waypoint or requested orientation",
+        "tcp_error_m": 0.0942,
+        "rotation_error_rad": 0.005,
+        "finger_opening_m": 0.08
+      },
+      {
+        "block": "insert",
+        "passed": false,
+        "detail": "The gripper did not finish aligning the peg before the insertion budget ran out.",
+        "tcp_error_m": 0.1241,
+        "rotation_error_rad": 0.006,
+        "finger_opening_m": 0.0451,
+        "fine_alignment_reached": false,
+        "tip_offset_before_correction_across_m": 0.0117,
+        "tip_offset_before_correction_vertical_m": -0.0083
+      },
+      {
+        "block": "approach",
+        "passed": false,
+        "detail": "TCP did not reach the waypoint or requested orientation",
+        "tcp_error_m": 0.1199,
+        "rotation_error_rad": 0.021,
+        "finger_opening_m": 0.08
+      }
+    ]
+  },
+  "extra_initial_test_episodes": 0,
+  "search_episodes": 12,
+  "validation_episodes": 16,
+  "final_episodes": 10,
+  "duration_s": 68.22,
+  "shared_initial_duration_s": 0,
+  "attempts": 3,
+  "initial_attempts": 0,
+  "mutation_attempts": 3,
+  "valid": 2,
+  "input_tokens": 1251,
+  "output_tokens": 78,
+  "model_duration_s": 27.927
+}

@@ -1,0 +1,4 @@
+{"file": "videos/candidate-0000-seed-100.mp4", "role": "search", "iteration": 0, "candidate": 0, "seed": 100, "success": false, "steps": 224}
+{"file": "videos/candidate-0002-seed-100.mp4", "role": "search", "iteration": 2, "candidate": 2, "seed": 100, "success": true, "steps": 214}
+{"file": "videos/candidate-0003-seed-100.mp4", "role": "search", "iteration": 3, "candidate": 3, "seed": 100, "success": true, "steps": 210}
+{"file": "videos/final-winner-0003-seed-300.mp4", "role": "test", "iteration": 3, "candidate": 3, "seed": 300, "success": true, "steps": 210}

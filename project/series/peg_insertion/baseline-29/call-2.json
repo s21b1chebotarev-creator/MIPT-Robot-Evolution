@@ -1,0 +1,18 @@
+{
+  "text": "\"insert_z\"",
+  "duration_s": 2.429,
+  "input_tokens": 92,
+  "output_tokens": 5,
+  "prompt": "Insert peg. align_mm: tolerance before feeding; advance_mm: feed step; probe_mm: circular recovery when jammed; stand_off: approach distance. Select one parameter for a four-value sweep. Success 5/6. Current overrides in mm: {'align_mm': 3}.  Choices: probe_mm, stand_off, insert_y, insert_z, grasp_x, lift_z, advance_mm, approach_z",
+  "seed": 1501376964,
+  "eligible": [
+    "probe_mm",
+    "stand_off",
+    "insert_y",
+    "insert_z",
+    "grasp_x",
+    "lift_z",
+    "advance_mm",
+    "approach_z"
+  ]
+}

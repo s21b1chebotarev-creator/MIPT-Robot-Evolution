@@ -1,0 +1,16 @@
+#!/bin/bash
+# Запуск только одного эксперимента на Linux с пользовательским systemd.
+set -eu
+cd "$(dirname "$0")"
+python="${PYTHON:-.venv/bin/python}"
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 LP_NUM_THREADS=2
+export EVOLVE_THREADS=2 EVOLVE_KEEP_ALIVE=1m CUDA_VISIBLE_DEVICES="" MALLOC_ARENA_MAX=2
+export MPLCONFIGDIR="${XDG_CACHE_HOME:-$HOME/.cache}/matplotlib"
+exec 9>"${XDG_RUNTIME_DIR:?}/mfti-evolve.lock"
+flock -n 9 || { echo "Уже идёт эксперимент." >&2; exit 1; }
+awk '/MemAvailable:/ {exit ($2 < 7*1024*1024)}' /proc/meminfo || {
+    echo "До запуска требуется 7 ГиБ доступной памяти с учётом отдельной модели." >&2
+    exit 1
+}
+systemd-run --user --scope --quiet -p MemoryHigh=1900M -p MemoryMax=2400M \
+  -p MemorySwapMax=0 -p CPUQuota=180% nice -n 12 "$python" -B -u "$@"

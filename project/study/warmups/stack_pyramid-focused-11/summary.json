@@ -1,0 +1,99 @@
+{
+  "task": "stack_pyramid",
+  "mode": "focused",
+  "provider": "ollama",
+  "initial_source": "file",
+  "search_seed": 11,
+  "winning_candidate": 3,
+  "baseline_seed_program": {
+    "successes": 1,
+    "total": 4,
+    "success_rate": 0.25,
+    "progress": 0.8125,
+    "failures": [
+      {
+        "block": "place_top",
+        "passed": false,
+        "detail": "The gripper released beside the midpoint between the two supports. Center the local Y offsets on the bridge anchor in both the lowering and opening commands. Keep X, Z, grip and steps unchanged.",
+        "tcp_error_m": 0.0002,
+        "rotation_error_rad": 0.03,
+        "finger_opening_m": 0.08,
+        "release_offset_across_supports_m": 0.033
+      },
+      {
+        "block": "approach_blue",
+        "passed": false,
+        "detail": "TCP did not reach the waypoint or requested orientation",
+        "tcp_error_m": 0.0779,
+        "rotation_error_rad": 0.568,
+        "finger_opening_m": 0.08
+      },
+      {
+        "block": "place_top",
+        "passed": false,
+        "detail": "The gripper released beside the midpoint between the two supports. Center the local Y offsets on the bridge anchor in both the lowering and opening commands. Keep X, Z, grip and steps unchanged.",
+        "tcp_error_m": 0.0,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.08,
+        "release_offset_across_supports_m": 0.033
+      }
+    ],
+    "mean_placement_error_m": 0.033025
+  },
+  "winner_search": {
+    "successes": 4,
+    "total": 4,
+    "success_rate": 1.0,
+    "progress": 1.0,
+    "failures": [],
+    "mean_placement_error_m": 0.02155
+  },
+  "validation": {
+    "successes": 7,
+    "total": 8,
+    "success_rate": 0.875,
+    "progress": 0.984375,
+    "failures": [
+      {
+        "block": "place_top",
+        "passed": false,
+        "detail": "The gripper released beside the midpoint between the two supports. Center the local Y offsets on the bridge anchor in both the lowering and opening commands. Keep X, Z, grip and steps unchanged.",
+        "tcp_error_m": 0.0001,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.08,
+        "release_offset_across_supports_m": 0.0329
+      }
+    ],
+    "mean_placement_error_m": 0.02985
+  },
+  "test": {
+    "successes": 19,
+    "total": 20,
+    "success_rate": 0.95,
+    "progress": 0.99375,
+    "failures": [
+      {
+        "block": "place_top",
+        "passed": false,
+        "detail": "The gripper released beside the midpoint between the two supports. Center the local Y offsets on the bridge anchor in both the lowering and opening commands. Keep X, Z, grip and steps unchanged.",
+        "tcp_error_m": 0.0001,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.08,
+        "release_offset_across_supports_m": 0.0329
+      }
+    ],
+    "mean_placement_error_m": 0.02469
+  },
+  "search_episodes": 12,
+  "validation_episodes": 16,
+  "final_episodes": 20,
+  "duration_s": 228.76,
+  "shared_initial_duration_s": 0,
+  "attempts": 3,
+  "initial_attempts": 0,
+  "mutation_attempts": 3,
+  "valid": 2,
+  "input_tokens": 3467,
+  "output_tokens": 478,
+  "model_duration_s": 111.114
+}

@@ -1,0 +1,11 @@
+{
+  "text": "\"approach_z\"",
+  "duration_s": 1.386,
+  "input_tokens": 73,
+  "output_tokens": 6,
+  "prompt": "Insert peg. align_mm: tolerance before feeding; advance_mm: feed step; probe_mm: circular recovery when jammed; stand_off: approach distance. Select one parameter for a four-value sweep. Success 3/6. Current overrides in mm: {}. TCP did not reach the waypoint or requested orientation Choices: approach_z",
+  "seed": 326915759,
+  "eligible": [
+    "approach_z"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "approach": [
+    {
+      "anchor": "red",
+      "offset": [
+        0,
+        0,
+        0.09
+      ],
+      "grip": 1,
+      "steps": 9,
+      "yaw": 0
+    }
+  ],
+  "grasp": [
+    {
+      "anchor": "red",
+      "offset": [
+        0,
+        0,
+        -0.018
+      ],
+      "grip": 1,
+      "steps": 7,
+      "yaw": 0
+    },
+    {
+      "anchor": "red",
+      "offset": [
+        0,
+        0,
+        -0.018
+      ],
+      "grip": -1,
+      "steps": 5,
+      "yaw": 0
+    }
+  ],
+  "lift": [
+    {
+      "anchor": "red",
+      "offset": [
+        0,
+        0,
+        0.1
+      ],
+      "grip": -1,
+      "steps": 6,
+      "yaw": 0
+    }
+  ],
+  "transfer": [
+    {
+      "anchor": "green",
+      "offset": [
+        0,
+        0,
+        0.1
+      ],
+      "grip": -1,
+      "steps": 11,
+      "yaw": 0
+    }
+  ],
+  "place": [
+    {
+      "anchor": "green",
+      "offset": [
+        0,
+        0,
+        0.027
+      ],
+      "grip": -1,
+      "steps": 6,
+      "yaw": 0
+    },
+    {
+      "anchor": "green",
+      "offset": [
+        0.03,
+        0,
+        0.027
+      ],
+      "grip": 1,
+      "steps": 6,
+      "yaw": 0
+    }
+  ]
+}

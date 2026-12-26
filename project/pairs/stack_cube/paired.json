@@ -1,0 +1,328 @@
+{
+  "task": "stack_cube",
+  "candidate": 1,
+  "initial": {
+    "successes": 0,
+    "total": 20,
+    "success_rate": 0.0,
+    "progress": 0.65,
+    "failures": [
+      {
+        "block": "place",
+        "passed": false,
+        "detail": "The gripper released beside the green cube. Center the horizontal offsets of both the lowering and the opening commands on the green anchor. Preserve height, grip and step counts.",
+        "tcp_error_m": 0.0003,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.0788,
+        "release_offset_from_green_xy_m": [
+          0.0297,
+          0.0
+        ]
+      },
+      {
+        "block": "place",
+        "passed": false,
+        "detail": "The gripper released beside the green cube. Center the horizontal offsets of both the lowering and the opening commands on the green anchor. Preserve height, grip and step counts.",
+        "tcp_error_m": 0.0003,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.0779,
+        "release_offset_from_green_xy_m": [
+          0.0297,
+          0.0001
+        ]
+      },
+      {
+        "block": "place",
+        "passed": false,
+        "detail": "The gripper released beside the green cube. Center the horizontal offsets of both the lowering and the opening commands on the green anchor. Preserve height, grip and step counts.",
+        "tcp_error_m": 0.0004,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.0785,
+        "release_offset_from_green_xy_m": [
+          0.0297,
+          -0.0
+        ]
+      },
+      {
+        "block": "place",
+        "passed": false,
+        "detail": "The gripper released beside the green cube. Center the horizontal offsets of both the lowering and the opening commands on the green anchor. Preserve height, grip and step counts.",
+        "tcp_error_m": 0.0004,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.0788,
+        "release_offset_from_green_xy_m": [
+          0.0297,
+          -0.0
+        ]
+      },
+      {
+        "block": "place",
+        "passed": false,
+        "detail": "The gripper released beside the green cube. Center the horizontal offsets of both the lowering and the opening commands on the green anchor. Preserve height, grip and step counts.",
+        "tcp_error_m": 0.0003,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.0785,
+        "release_offset_from_green_xy_m": [
+          0.0297,
+          0.0
+        ]
+      },
+      {
+        "block": "approach",
+        "passed": false,
+        "detail": "TCP did not reach the waypoint or requested orientation",
+        "tcp_error_m": 0.0615,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.08
+      },
+      {
+        "block": "place",
+        "passed": false,
+        "detail": "The gripper released beside the green cube. Center the horizontal offsets of both the lowering and the opening commands on the green anchor. Preserve height, grip and step counts.",
+        "tcp_error_m": 0.0003,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.0784,
+        "release_offset_from_green_xy_m": [
+          0.0297,
+          -0.0001
+        ]
+      },
+      {
+        "block": "place",
+        "passed": false,
+        "detail": "The gripper released beside the green cube. Center the horizontal offsets of both the lowering and the opening commands on the green anchor. Preserve height, grip and step counts.",
+        "tcp_error_m": 0.0004,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.0782,
+        "release_offset_from_green_xy_m": [
+          0.0297,
+          -0.0001
+        ]
+      },
+      {
+        "block": "place",
+        "passed": false,
+        "detail": "The gripper released beside the green cube. Center the horizontal offsets of both the lowering and the opening commands on the green anchor. Preserve height, grip and step counts.",
+        "tcp_error_m": 0.0003,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.0784,
+        "release_offset_from_green_xy_m": [
+          0.0297,
+          -0.0
+        ]
+      },
+      {
+        "block": "approach",
+        "passed": false,
+        "detail": "TCP did not reach the waypoint or requested orientation",
+        "tcp_error_m": 0.0889,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.08
+      },
+      {
+        "block": "place",
+        "passed": false,
+        "detail": "The gripper released beside the green cube. Center the horizontal offsets of both the lowering and the opening commands on the green anchor. Preserve height, grip and step counts.",
+        "tcp_error_m": 0.0003,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.0781,
+        "release_offset_from_green_xy_m": [
+          0.0297,
+          -0.0
+        ]
+      },
+      {
+        "block": "place",
+        "passed": false,
+        "detail": "The gripper released beside the green cube. Center the horizontal offsets of both the lowering and the opening commands on the green anchor. Preserve height, grip and step counts.",
+        "tcp_error_m": 0.0003,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.0784,
+        "release_offset_from_green_xy_m": [
+          0.0297,
+          -0.0001
+        ]
+      },
+      {
+        "block": "place",
+        "passed": false,
+        "detail": "The gripper released beside the green cube. Center the horizontal offsets of both the lowering and the opening commands on the green anchor. Preserve height, grip and step counts.",
+        "tcp_error_m": 0.0003,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.078,
+        "release_offset_from_green_xy_m": [
+          0.0297,
+          -0.0
+        ]
+      },
+      {
+        "block": "transfer",
+        "passed": false,
+        "detail": "TCP did not reach the waypoint or requested orientation",
+        "tcp_error_m": 0.0423,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.0421
+      },
+      {
+        "block": "transfer",
+        "passed": false,
+        "detail": "TCP did not reach the waypoint or requested orientation",
+        "tcp_error_m": 0.097,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.0465
+      },
+      {
+        "block": "place",
+        "passed": false,
+        "detail": "The gripper released beside the green cube. Center the horizontal offsets of both the lowering and the opening commands on the green anchor. Preserve height, grip and step counts.",
+        "tcp_error_m": 0.0003,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.0784,
+        "release_offset_from_green_xy_m": [
+          0.0297,
+          0.0
+        ]
+      },
+      {
+        "block": "place",
+        "passed": false,
+        "detail": "The gripper released beside the green cube. Center the horizontal offsets of both the lowering and the opening commands on the green anchor. Preserve height, grip and step counts.",
+        "tcp_error_m": 0.0004,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.0784,
+        "release_offset_from_green_xy_m": [
+          0.0297,
+          -0.0
+        ]
+      },
+      {
+        "block": "approach",
+        "passed": false,
+        "detail": "TCP did not reach the waypoint or requested orientation",
+        "tcp_error_m": 0.0793,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.08
+      },
+      {
+        "block": "place",
+        "passed": false,
+        "detail": "The gripper released beside the green cube. Center the horizontal offsets of both the lowering and the opening commands on the green anchor. Preserve height, grip and step counts.",
+        "tcp_error_m": 0.0003,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.078,
+        "release_offset_from_green_xy_m": [
+          0.0297,
+          -0.0002
+        ]
+      },
+      {
+        "block": "transfer",
+        "passed": false,
+        "detail": "TCP did not reach the waypoint or requested orientation",
+        "tcp_error_m": 0.0906,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.042
+      }
+    ],
+    "mean_placement_error_m": 0.02967159633171233
+  },
+  "selected": {
+    "successes": 13,
+    "total": 20,
+    "success_rate": 0.65,
+    "progress": 0.8399999999999999,
+    "failures": [
+      {
+        "block": "place",
+        "passed": false,
+        "detail": "The gripper released beside the green cube. Center the horizontal offsets of both the lowering and the opening commands on the green anchor. Preserve height, grip and step counts.",
+        "tcp_error_m": 0.0015,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.0788,
+        "release_offset_from_green_xy_m": [
+          0.0285,
+          0.0001
+        ]
+      },
+      {
+        "block": "approach",
+        "passed": false,
+        "detail": "TCP did not reach the waypoint or requested orientation",
+        "tcp_error_m": 0.0615,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.08
+      },
+      {
+        "block": "place",
+        "passed": false,
+        "detail": "The gripper released beside the green cube. Center the horizontal offsets of both the lowering and the opening commands on the green anchor. Preserve height, grip and step counts.",
+        "tcp_error_m": 0.0015,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.0785,
+        "release_offset_from_green_xy_m": [
+          0.0286,
+          -0.0005
+        ]
+      },
+      {
+        "block": "place",
+        "passed": false,
+        "detail": "The gripper released beside the green cube. Center the horizontal offsets of both the lowering and the opening commands on the green anchor. Preserve height, grip and step counts.",
+        "tcp_error_m": 0.0017,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.0783,
+        "release_offset_from_green_xy_m": [
+          0.0287,
+          -0.0011
+        ]
+      },
+      {
+        "block": "approach",
+        "passed": false,
+        "detail": "TCP did not reach the waypoint or requested orientation",
+        "tcp_error_m": 0.0889,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.08
+      },
+      {
+        "block": "transfer",
+        "passed": false,
+        "detail": "TCP did not reach the waypoint or requested orientation",
+        "tcp_error_m": 0.097,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.0465
+      },
+      {
+        "block": "place",
+        "passed": false,
+        "detail": "The gripper released beside the green cube. Center the horizontal offsets of both the lowering and the opening commands on the green anchor. Preserve height, grip and step counts.",
+        "tcp_error_m": 0.0015,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.0784,
+        "release_offset_from_green_xy_m": [
+          0.0285,
+          0.0
+        ]
+      }
+    ],
+    "mean_placement_error_m": 0.02311445005639282
+  },
+  "episodes": 40,
+  "gains": [
+    601,
+    602,
+    603,
+    604,
+    608,
+    610,
+    611,
+    612,
+    613,
+    616,
+    617,
+    618,
+    619
+  ],
+  "losses": [],
+  "duration_s": 11.5
+}

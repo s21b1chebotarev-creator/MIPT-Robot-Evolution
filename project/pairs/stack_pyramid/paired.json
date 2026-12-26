@@ -1,0 +1,206 @@
+{
+  "task": "stack_pyramid",
+  "candidate": 3,
+  "initial": {
+    "successes": 2,
+    "total": 20,
+    "success_rate": 0.1,
+    "progress": 0.8875,
+    "failures": [
+      {
+        "block": "place_top",
+        "passed": false,
+        "detail": "The gripper released beside the midpoint between the two supports. Center the local Y offsets on the bridge anchor in both the lowering and opening commands. Keep X, Z, grip and steps unchanged.",
+        "tcp_error_m": 0.0,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.08,
+        "release_offset_across_supports_m": 0.033
+      },
+      {
+        "block": "place_top",
+        "passed": false,
+        "detail": "The gripper released beside the midpoint between the two supports. Center the local Y offsets on the bridge anchor in both the lowering and opening commands. Keep X, Z, grip and steps unchanged.",
+        "tcp_error_m": 0.0,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.08,
+        "release_offset_across_supports_m": 0.033
+      },
+      {
+        "block": "place_top",
+        "passed": false,
+        "detail": "The gripper released beside the midpoint between the two supports. Center the local Y offsets on the bridge anchor in both the lowering and opening commands. Keep X, Z, grip and steps unchanged.",
+        "tcp_error_m": 0.0,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.08,
+        "release_offset_across_supports_m": 0.033
+      },
+      {
+        "block": "place_top",
+        "passed": false,
+        "detail": "The gripper released beside the midpoint between the two supports. Center the local Y offsets on the bridge anchor in both the lowering and opening commands. Keep X, Z, grip and steps unchanged.",
+        "tcp_error_m": 0.0,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.08,
+        "release_offset_across_supports_m": 0.033
+      },
+      {
+        "block": "place_top",
+        "passed": false,
+        "detail": "The gripper released beside the midpoint between the two supports. Center the local Y offsets on the bridge anchor in both the lowering and opening commands. Keep X, Z, grip and steps unchanged.",
+        "tcp_error_m": 0.0,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.08,
+        "release_offset_across_supports_m": 0.033
+      },
+      {
+        "block": "place_top",
+        "passed": false,
+        "detail": "The gripper released beside the midpoint between the two supports. Center the local Y offsets on the bridge anchor in both the lowering and opening commands. Keep X, Z, grip and steps unchanged.",
+        "tcp_error_m": 0.0,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.08,
+        "release_offset_across_supports_m": 0.033
+      },
+      {
+        "block": "place_top",
+        "passed": false,
+        "detail": "The gripper released beside the midpoint between the two supports. Center the local Y offsets on the bridge anchor in both the lowering and opening commands. Keep X, Z, grip and steps unchanged.",
+        "tcp_error_m": 0.0,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.08,
+        "release_offset_across_supports_m": 0.033
+      },
+      {
+        "block": "place_top",
+        "passed": false,
+        "detail": "The gripper released beside the midpoint between the two supports. Center the local Y offsets on the bridge anchor in both the lowering and opening commands. Keep X, Z, grip and steps unchanged.",
+        "tcp_error_m": 0.0,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.08,
+        "release_offset_across_supports_m": 0.033
+      },
+      {
+        "block": "place_top",
+        "passed": false,
+        "detail": "The gripper released beside the midpoint between the two supports. Center the local Y offsets on the bridge anchor in both the lowering and opening commands. Keep X, Z, grip and steps unchanged.",
+        "tcp_error_m": 0.0,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.08,
+        "release_offset_across_supports_m": 0.033
+      },
+      {
+        "block": "place_top",
+        "passed": false,
+        "detail": "The gripper released beside the midpoint between the two supports. Center the local Y offsets on the bridge anchor in both the lowering and opening commands. Keep X, Z, grip and steps unchanged.",
+        "tcp_error_m": 0.0,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.08,
+        "release_offset_across_supports_m": 0.033
+      },
+      {
+        "block": "place_top",
+        "passed": false,
+        "detail": "The gripper released beside the midpoint between the two supports. Center the local Y offsets on the bridge anchor in both the lowering and opening commands. Keep X, Z, grip and steps unchanged.",
+        "tcp_error_m": 0.0,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.08,
+        "release_offset_across_supports_m": 0.033
+      },
+      {
+        "block": "place_top",
+        "passed": false,
+        "detail": "The gripper released beside the midpoint between the two supports. Center the local Y offsets on the bridge anchor in both the lowering and opening commands. Keep X, Z, grip and steps unchanged.",
+        "tcp_error_m": 0.0,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.08,
+        "release_offset_across_supports_m": 0.033
+      },
+      {
+        "block": "place_top",
+        "passed": false,
+        "detail": "The gripper released beside the midpoint between the two supports. Center the local Y offsets on the bridge anchor in both the lowering and opening commands. Keep X, Z, grip and steps unchanged.",
+        "tcp_error_m": 0.0,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.08,
+        "release_offset_across_supports_m": 0.033
+      },
+      {
+        "block": "place_top",
+        "passed": false,
+        "detail": "The gripper released beside the midpoint between the two supports. Center the local Y offsets on the bridge anchor in both the lowering and opening commands. Keep X, Z, grip and steps unchanged.",
+        "tcp_error_m": 0.0,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.08,
+        "release_offset_across_supports_m": 0.033
+      },
+      {
+        "block": "place_top",
+        "passed": false,
+        "detail": "The gripper released beside the midpoint between the two supports. Center the local Y offsets on the bridge anchor in both the lowering and opening commands. Keep X, Z, grip and steps unchanged.",
+        "tcp_error_m": 0.0,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.08,
+        "release_offset_across_supports_m": 0.033
+      },
+      {
+        "block": "place_top",
+        "passed": false,
+        "detail": "The gripper released beside the midpoint between the two supports. Center the local Y offsets on the bridge anchor in both the lowering and opening commands. Keep X, Z, grip and steps unchanged.",
+        "tcp_error_m": 0.0,
+        "rotation_error_rad": 0.001,
+        "finger_opening_m": 0.08,
+        "release_offset_across_supports_m": 0.033
+      },
+      {
+        "block": "place_top",
+        "passed": false,
+        "detail": "The gripper released beside the midpoint between the two supports. Center the local Y offsets on the bridge anchor in both the lowering and opening commands. Keep X, Z, grip and steps unchanged.",
+        "tcp_error_m": 0.0,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.08,
+        "release_offset_across_supports_m": 0.033
+      },
+      {
+        "block": "place_top",
+        "passed": false,
+        "detail": "The gripper released beside the midpoint between the two supports. Center the local Y offsets on the bridge anchor in both the lowering and opening commands. Keep X, Z, grip and steps unchanged.",
+        "tcp_error_m": 0.0,
+        "rotation_error_rad": 0.0,
+        "finger_opening_m": 0.08,
+        "release_offset_across_supports_m": 0.033
+      }
+    ],
+    "mean_placement_error_m": 0.033005
+  },
+  "selected": {
+    "successes": 20,
+    "total": 20,
+    "success_rate": 1.0,
+    "progress": 1.0,
+    "failures": [],
+    "mean_placement_error_m": 0.023755000000000002
+  },
+  "episodes": 40,
+  "gains": [
+    600,
+    602,
+    603,
+    604,
+    605,
+    607,
+    608,
+    609,
+    610,
+    611,
+    612,
+    613,
+    614,
+    615,
+    616,
+    617,
+    618,
+    619
+  ],
+  "losses": [],
+  "duration_s": 60.57
+}

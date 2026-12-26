@@ -1,0 +1,5 @@
+task,candidate,initial,selected,total,gained,lost
+stack_cube,1,0,13,20,13,0
+stack_pyramid,3,2,20,20,18,0
+peg_insertion,0,9,9,20,0,0
+pull_tool,1,13,16,20,3,0

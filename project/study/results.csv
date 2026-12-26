@@ -1,0 +1,9 @@
+winner,initial_test_successes,extra_initial_test_episodes,task,mode,seed,provider,test_successes,test_episodes,test_success_rate,validation_success_rate,search_episodes,validation_episodes,calls,valid_mutations,initial_source,initial_calls,mutation_calls,input_tokens,output_tokens,elapsed_seconds,shared_initial_seconds
+0,4,0,peg_insertion,baseline,11,ollama,4,10,0.4,1.0,12,16,3,2,file,0,3,1251,78,68.22,0
+0,4,0,peg_insertion,diagnosis,11,ollama,4,10,0.4,1.0,12,16,3,2,file,0,3,1624,78,82.48,0
+0,4,0,peg_insertion,focused,11,ollama,4,10,0.4,1.0,12,16,3,2,file,0,3,1519,78,86.46,0
+0,4,0,pull_tool,baseline,11,ollama,4,10,0.4,0.75,16,16,3,3,file,0,3,1312,83,57.74,0
+0,4,0,pull_tool,diagnosis,11,ollama,4,10,0.4,0.75,16,16,3,3,file,0,3,1473,82,64.04,0
+0,4,0,pull_tool,focused,11,ollama,4,10,0.4,0.75,16,16,3,3,file,0,3,1374,80,79.77,0
+1,,0,stack_cube,focused,11,ollama,14,20,0.7,0.5,8,16,3,1,file,0,3,2244,518,209.62,0
+3,,0,stack_pyramid,focused,11,ollama,19,20,0.95,0.875,12,16,3,2,file,0,3,3467,478,228.76,0

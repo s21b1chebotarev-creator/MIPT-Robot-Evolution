@@ -1,0 +1,20 @@
+#!/bin/bash
+# Каждый поиск завершается до запуска следующего. Повторный запуск пропускает готовые результаты.
+set -eu
+cd "$(dirname "$0")"
+root=${1:-runs/study}
+for mode in focused baseline diagnosis; do
+    for task in pull_tool peg_insertion; do
+        directory="$root/$task-$mode-11"
+        if test -s "$directory/summary.json"; then continue; fi
+        if test -e "$directory"; then
+            echo "Незавершённый запуск в $directory. Сохраните его отдельно перед повтором." >&2
+            exit 1
+        fi
+        ./limited-run -m evolve search --task "$task" --mode "$mode" --search-seed 11 \
+          --calls 3 --validate-every 1 --validation-seeds 200,201,202,203 \
+          --test-seeds 500,501,502,503,504,505,506,507,508,509 \
+          --no-record-videos --output "$directory"
+    done
+done
+./limited-run -m evolve report "$root"

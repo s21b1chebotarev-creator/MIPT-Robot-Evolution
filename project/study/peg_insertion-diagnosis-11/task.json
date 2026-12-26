@@ -1,0 +1,47 @@
+{
+  "name": "peg_insertion",
+  "env_id": "PegInsertionSide-v1",
+  "goal": "Grasp the white half of the peg, align the orange end with the opening, and insert it into the box sideways.",
+  "scene": "peg",
+  "max_steps": 100,
+  "anchors": {
+    "peg_tail": "Grasp position on the white half; orientation is inferred from the orange half",
+    "pre_insert": "TCP position for the tip just outside the estimated opening; local +X goes into the box",
+    "insert": "TCP position for the tip near the box center; local +X goes into the box"
+  },
+  "checks": {
+    "approach": "approach",
+    "grasp": "grip",
+    "lift": "grip",
+    "align": "target",
+    "insert": "success"
+  },
+  "camera": {
+    "eye": [
+      0.57,
+      -0.52,
+      0.39
+    ],
+    "target": [
+      0.0,
+      0.055,
+      0.045
+    ],
+    "size": 384,
+    "fov": 1.1,
+    "tip_view": {
+      "eye": [
+        0.01,
+        0.12,
+        0.66
+      ],
+      "target": [
+        0.0,
+        0.08,
+        0.04
+      ],
+      "size": 256,
+      "fov": 1.0
+    }
+  }
+}

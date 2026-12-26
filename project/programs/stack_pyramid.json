@@ -1,0 +1,33 @@
+{
+  "approach_red": [
+    {"anchor": "red", "offset": [0, 0, 0.08], "grip": 1, "steps": 16, "yaw": 0}
+  ],
+  "grasp_red": [
+    {"anchor": "red", "offset": [0, 0, -0.017], "grip": 1, "steps": 13, "yaw": 0},
+    {"anchor": "red", "offset": [0, 0, -0.017], "grip": -1, "steps": 12, "yaw": 0}
+  ],
+  "lift_red": [
+    {"anchor": "red", "offset": [0, 0, 0.11], "grip": -1, "steps": 15, "yaw": 0}
+  ],
+  "place_base": [
+    {"anchor": "red_base", "offset": [0, 0, 0.11], "grip": -1, "steps": 18, "yaw": 0},
+    {"anchor": "red_base", "offset": [0, 0, -0.016], "grip": -1, "steps": 14, "yaw": 0},
+    {"anchor": "red_base", "offset": [0, 0, -0.016], "grip": 1, "steps": 13, "yaw": 0}
+  ],
+  "approach_blue": [
+    {"anchor": "red_base", "offset": [0, 0, 0.10], "grip": 1, "steps": 12, "yaw": 0},
+    {"anchor": "blue", "offset": [0, 0, 0.10], "grip": 1, "steps": 18, "yaw": 0}
+  ],
+  "grasp_blue": [
+    {"anchor": "blue", "offset": [0, 0, -0.017], "grip": 1, "steps": 13, "yaw": 0},
+    {"anchor": "blue", "offset": [0, 0, -0.017], "grip": -1, "steps": 12, "yaw": 0}
+  ],
+  "lift_blue": [
+    {"anchor": "blue", "offset": [0, 0, 0.12], "grip": -1, "steps": 15, "yaw": 0}
+  ],
+  "place_top": [
+    {"anchor": "bridge", "offset": [0, 0, 0.12], "grip": -1, "steps": 19, "yaw": 0},
+    {"anchor": "bridge", "offset": [0, 0.033, 0.024], "grip": -1, "steps": 14, "yaw": 0},
+    {"anchor": "bridge", "offset": [0, 0.033, 0.024], "grip": 1, "steps": 20, "yaw": 0}
+  ]
+}
