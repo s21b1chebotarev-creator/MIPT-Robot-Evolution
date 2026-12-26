@@ -8,7 +8,7 @@
 
 Помогает ли ограничение поиска тем этапом движения, где робот впервые допустил ошибку? В каждом раунде Qwen3 4B выбирала параметр стартовой или улучшенной программы. Система проверяла четыре его значения в симуляторе ManiSkill.
 
-| Задача | Старт | Программа, выбранная до теста | Видео одной сцены | Пример неудачи |
+| Задача | Старт | Программа, выбранная до теста | Видео одной сцены | Неудача после улучшения |
 |---|---:|---:|---|---|
 | Вставка детали | 11 из 24 | 15 из 24 | [До](project/series/peg_insertion/videos/903-initial.mp4) · [После](project/series/peg_insertion/videos/903-selected.mp4) | [Сцена 907](project/series/peg_insertion/videos/907-selected.mp4) |
 | Работа с крюком | 17 из 24 | 21 из 24 | [До](project/series/pull_tool/videos/900-initial.mp4) · [После](project/series/pull_tool/videos/900-selected.mp4) | [Сцена 903](project/series/pull_tool/videos/903-selected.mp4) |
