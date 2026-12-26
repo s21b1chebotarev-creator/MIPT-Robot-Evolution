@@ -13,7 +13,7 @@ def read(path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def render(folder, plan, rows):
+def render(folder, plan, rows, controls):
     task = folder.name
     title = "Вставка детали" if task == "peg_insertion" else "Кубик и крюк"
     chosen = next(r for r in rows if r["mode"] == plan["mode"] and int(r["seed"]) == plan["seed"])
@@ -24,6 +24,12 @@ def render(folder, plan, rows):
         columns = "".join(f'<td><a href="project/series/{task}/{mode}-{r["seed"]}/selection.json">{r["test"]}</a></td>'
                           for r in entries)
         body.append(f'<tr><td>{mode}</td>{columns}<td>{mean(scores)/int(chosen["total"]):.1%}</td></tr>')
+    for mode, label in [("baseline", "Случайно, все параметры"), ("focused", "Случайно, с ограничением")]:
+        runs = [r for r in controls if r["mode"] == mode]
+        columns = "".join(f'<td><a href="project/control/{task}/{mode}-{r["seed"]}/selection.json">{r["test"]}</a></td>'
+                          for r in runs)
+        fraction = mean(int(r["test"]) / int(r["total"]) for r in runs)
+        body.append(f'<tr><td>{label}</td>{columns}<td>{fraction:.1%}</td></tr>')
     directory = folder / (plan["mode"] + "-" + str(plan["seed"]))
     winner = read(directory / "selection.json")["winner"]
     changes = ", ".join(f"{k} = {v} мм" for k,v in winner["changes_mm"].items()) or "осталась стартовая программа"
@@ -51,7 +57,10 @@ def main():
     plan = read(DIR / "frozen.json")
     with (DIR / "results.csv").open() as file:
         data = list(csv.DictReader(file))
-    articles = [render(DIR / task, selected, [r for r in data if r["task"] == task])
+    with (ROOT / "control/results.csv").open() as file:
+        controls = list(csv.DictReader(file))
+    articles = [render(DIR / task, selected, [r for r in data if r["task"] == task],
+                       [r for r in controls if r["task"] == task])
                 for task, selected in plan.items()]
     header = """<!doctype html><html lang="ru"><meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1"><title>ManiSkill · Повторные поиски</title>
@@ -65,15 +74,18 @@ def main():
     <p><a href="report.pdf">Отчёт PDF</a> · <a href="#peg_insertion">Вставка</a> · <a href="#pull_tool">Крюк</a> · <a href="project/pilot.html">Разминки и пилот</a></p>
     <p>На новых сценах обе выбранные программы дали по четыре дополнительных успеха без потерь.
     Эти же правки находил и базовый поиск. Гипотеза о преимуществе ограничения правок первым проблемным этапом не подтвердилась.</p>
-    <p>21 поиск · 12 мутаций в каждом · 24 новые сцены на задачу</p>
+    <p>21 запуск с Qwen и 12 контрольных запусков · 12 мутаций за запуск · 24 тестовые сцены на задачу</p>
     <p>Qwen3 4B три раза выбирает параметр, для которого алгоритм проверяет четыре значения.
     Baseline получает общую оценку. Diagnosis получает ещё и диагноз сбоя.
     Focused ограничивает выбор этапом сбоя, пока там остаются параметры.
     В дополнительном режиме Contact для вставки учитывается, началась ли подача детали.</p>
+    <p>После основной серии мы повторили поиск без Qwen. В двух нижних строках каждой таблицы
+    параметр выбирается случайно из всех доступных или из списка, ограниченного диагностикой.
+    При свободном выборе без подсказки Qwen опередила случайный выбор в среднем на 2,8 процентного пункта в каждой задаче. При ограничении средние совпали. Три повтора на уже изученных сценах не позволяют установить устойчивое преимущество.</p>
     <p>Крупные числа показывают парный тест стартовой и одной заранее выбранной программы.
     В таблицах собраны все повторы. Нажмите на число, чтобы открыть журнал выбора программы. Одинаковые программы на одинаковых сценах используют общий результат.
     Ролики записаны отдельными повторами.</p>
-    <p><a href="project/series/frozen.json">Выбор до теста</a> · <a href="project/series/results.csv">Все результаты CSV</a> ·
+    <p><a href="project/series/frozen.json">Выбор до теста</a> · <a href="project/series/results.csv">С Qwen (CSV)</a> · <a href="project/control/results.csv">Без модели (CSV)</a> ·
     <a href="project/README.md">Воспроизведение эксперимента</a></p>"""
     (ROOT.parent / "index.html").write_text(header + "".join(articles) + "</html>", encoding="utf-8")
 

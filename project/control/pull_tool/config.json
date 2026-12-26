@@ -1,0 +1,287 @@
+{
+  "task": {
+    "name": "pull_tool",
+    "env_id": "PullCubeTool-v1",
+    "goal": "Grasp the red L-shaped tool, put its hook beyond the blue cube, and pull the cube toward the Panda until it is inside the reachable region.",
+    "scene": "tool",
+    "max_steps": 100,
+    "anchors": {
+      "handle": "Grasp position on the near end of the tool handle",
+      "behind_cube": "Grasp TCP target with the hook slightly behind the far side of the blue cube",
+      "pulled": "Grasp TCP target after pulling along the world -X direction toward the robot"
+    },
+    "checks": {
+      "approach": "approach",
+      "grasp_tool": "grip",
+      "lift": "grip",
+      "position_hook": "target",
+      "pull": "success"
+    },
+    "camera": {
+      "eye": [
+        0.1,
+        -0.2,
+        0.64
+      ],
+      "target": [
+        0.01,
+        -0.055,
+        0.02
+      ],
+      "size": 224,
+      "fov": 1.3
+    }
+  },
+  "initial": {
+    "approach": [
+      {
+        "anchor": "handle",
+        "offset": [
+          0,
+          0,
+          0.11
+        ],
+        "grip": 1,
+        "steps": 16,
+        "yaw": 0
+      }
+    ],
+    "grasp_tool": [
+      {
+        "anchor": "handle",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "grip": 1,
+        "steps": 11,
+        "yaw": 0
+      },
+      {
+        "anchor": "handle",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "grip": -1,
+        "steps": 8,
+        "yaw": 0
+      }
+    ],
+    "lift": [
+      {
+        "anchor": "handle",
+        "offset": [
+          0,
+          0,
+          0.13
+        ],
+        "grip": -1,
+        "steps": 8,
+        "yaw": 0
+      }
+    ],
+    "position_hook": [
+      {
+        "anchor": "behind_cube",
+        "offset": [
+          0,
+          0,
+          0.11
+        ],
+        "grip": -1,
+        "steps": 16,
+        "yaw": 0
+      },
+      {
+        "anchor": "behind_cube",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "grip": -1,
+        "steps": 12,
+        "yaw": 0
+      }
+    ],
+    "pull": [
+      {
+        "anchor": "pulled",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "grip": -1,
+        "steps": 26,
+        "yaw": 0
+      }
+    ]
+  },
+  "menu": {
+    "hook_x": [
+      "position_hook",
+      [
+        1
+      ],
+      0,
+      [
+        -8,
+        4,
+        8,
+        16
+      ]
+    ],
+    "hook_y": [
+      "position_hook",
+      [
+        1
+      ],
+      1,
+      [
+        -16,
+        -8,
+        8,
+        16
+      ]
+    ],
+    "hook_z": [
+      "position_hook",
+      [
+        1
+      ],
+      2,
+      [
+        -8,
+        -4,
+        4,
+        8
+      ]
+    ],
+    "pull_x": [
+      "pull",
+      [
+        0
+      ],
+      0,
+      [
+        -40,
+        -20,
+        20,
+        40
+      ]
+    ],
+    "pull_y": [
+      "pull",
+      [
+        0
+      ],
+      1,
+      [
+        -24,
+        -12,
+        12,
+        24
+      ]
+    ],
+    "grasp_x": [
+      "grasp_tool",
+      [
+        0,
+        1
+      ],
+      0,
+      [
+        -12,
+        -6,
+        6,
+        12
+      ]
+    ],
+    "approach_z": [
+      "approach",
+      [
+        0
+      ],
+      2,
+      [
+        -30,
+        -15,
+        15,
+        30
+      ]
+    ],
+    "lift_z": [
+      "lift",
+      [
+        0
+      ],
+      2,
+      [
+        -30,
+        -15,
+        15,
+        30
+      ]
+    ]
+  },
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "rounds": 3,
+  "search": [
+    700,
+    701,
+    702,
+    703,
+    704,
+    705
+  ],
+  "validation": [
+    800,
+    801,
+    802,
+    803,
+    804,
+    805,
+    806,
+    807
+  ],
+  "test": [
+    900,
+    901,
+    902,
+    903,
+    904,
+    905,
+    906,
+    907,
+    908,
+    909,
+    910,
+    911,
+    912,
+    913,
+    914,
+    915,
+    916,
+    917,
+    918,
+    919,
+    920,
+    921,
+    922,
+    923
+  ],
+  "modes": [
+    "baseline",
+    "focused"
+  ],
+  "selector": "uniform",
+  "reuse": true
+}

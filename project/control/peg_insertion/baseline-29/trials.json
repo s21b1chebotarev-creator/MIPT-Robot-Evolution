@@ -1,0 +1,490 @@
+[
+  {
+    "id": 0,
+    "key": "610f1d3c9d6812e38019",
+    "parent": null,
+    "changes_mm": {},
+    "score": {
+      "successes": 3,
+      "total": 6,
+      "success_rate": 0.5,
+      "progress": 0.6333333333333333,
+      "failures": [
+        {
+          "block": "approach",
+          "passed": false,
+          "detail": "TCP did not reach the waypoint or requested orientation",
+          "tcp_error_m": 0.0633,
+          "rotation_error_rad": 0.158,
+          "finger_opening_m": 0.08
+        },
+        {
+          "block": "insert",
+          "passed": false,
+          "detail": "The gripper did not finish aligning the peg before the insertion budget ran out.",
+          "tcp_error_m": 0.1229,
+          "rotation_error_rad": 0.006,
+          "finger_opening_m": 0.046,
+          "fine_alignment_reached": false,
+          "tip_offset_before_correction_across_m": 0.011,
+          "tip_offset_before_correction_vertical_m": -0.0088
+        },
+        {
+          "block": "approach",
+          "passed": false,
+          "detail": "TCP did not reach the waypoint or requested orientation",
+          "tcp_error_m": 0.1299,
+          "rotation_error_rad": 0.001,
+          "finger_opening_m": 0.08
+        }
+      ]
+    }
+  },
+  {
+    "id": 1,
+    "key": "0e70a7da6a13f89c9e6f",
+    "parent": 0,
+    "changes_mm": {
+      "insert_z": -2
+    },
+    "score": {
+      "successes": 4,
+      "total": 6,
+      "success_rate": 0.6666666666666666,
+      "progress": 0.7999999999999999,
+      "failures": [
+        {
+          "block": "insert",
+          "passed": false,
+          "detail": "The gripper did not finish aligning the peg before the insertion budget ran out.",
+          "tcp_error_m": 0.1229,
+          "rotation_error_rad": 0.006,
+          "finger_opening_m": 0.046,
+          "fine_alignment_reached": false,
+          "tip_offset_before_correction_across_m": 0.011,
+          "tip_offset_before_correction_vertical_m": -0.0088
+        },
+        {
+          "block": "approach",
+          "passed": false,
+          "detail": "TCP did not reach the waypoint or requested orientation",
+          "tcp_error_m": 0.1299,
+          "rotation_error_rad": 0.001,
+          "finger_opening_m": 0.08
+        }
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "key": "775be6679b401f2daea9",
+    "parent": 0,
+    "changes_mm": {
+      "insert_z": -1
+    },
+    "score": {
+      "successes": 4,
+      "total": 6,
+      "success_rate": 0.6666666666666666,
+      "progress": 0.7999999999999999,
+      "failures": [
+        {
+          "block": "insert",
+          "passed": false,
+          "detail": "The gripper did not finish aligning the peg before the insertion budget ran out.",
+          "tcp_error_m": 0.1229,
+          "rotation_error_rad": 0.006,
+          "finger_opening_m": 0.046,
+          "fine_alignment_reached": false,
+          "tip_offset_before_correction_across_m": 0.011,
+          "tip_offset_before_correction_vertical_m": -0.0088
+        },
+        {
+          "block": "approach",
+          "passed": false,
+          "detail": "TCP did not reach the waypoint or requested orientation",
+          "tcp_error_m": 0.1299,
+          "rotation_error_rad": 0.001,
+          "finger_opening_m": 0.08
+        }
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "key": "93025d199b2e720a1134",
+    "parent": 0,
+    "changes_mm": {
+      "insert_z": 1
+    },
+    "score": {
+      "successes": 3,
+      "total": 6,
+      "success_rate": 0.5,
+      "progress": 0.6333333333333333,
+      "failures": [
+        {
+          "block": "approach",
+          "passed": false,
+          "detail": "TCP did not reach the waypoint or requested orientation",
+          "tcp_error_m": 0.0633,
+          "rotation_error_rad": 0.158,
+          "finger_opening_m": 0.08
+        },
+        {
+          "block": "insert",
+          "passed": false,
+          "detail": "The gripper did not finish aligning the peg before the insertion budget ran out.",
+          "tcp_error_m": 0.1229,
+          "rotation_error_rad": 0.006,
+          "finger_opening_m": 0.046,
+          "fine_alignment_reached": false,
+          "tip_offset_before_correction_across_m": 0.011,
+          "tip_offset_before_correction_vertical_m": -0.0088
+        },
+        {
+          "block": "approach",
+          "passed": false,
+          "detail": "TCP did not reach the waypoint or requested orientation",
+          "tcp_error_m": 0.1299,
+          "rotation_error_rad": 0.001,
+          "finger_opening_m": 0.08
+        }
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "key": "0859ba9f8949bacdb21a",
+    "parent": 0,
+    "changes_mm": {
+      "insert_z": 2
+    },
+    "score": {
+      "successes": 3,
+      "total": 6,
+      "success_rate": 0.5,
+      "progress": 0.7666666666666666,
+      "failures": [
+        {
+          "block": "insert",
+          "passed": false,
+          "detail": "TCP stopped short during insertion; inspect alignment and clearance",
+          "tcp_error_m": 0.1269,
+          "rotation_error_rad": 0.03,
+          "finger_opening_m": 0.0283,
+          "fine_alignment_reached": true,
+          "tip_offset_before_correction_across_m": 0.0018,
+          "tip_offset_before_correction_vertical_m": -0.0033
+        },
+        {
+          "block": "insert",
+          "passed": false,
+          "detail": "The gripper did not finish aligning the peg before the insertion budget ran out.",
+          "tcp_error_m": 0.1229,
+          "rotation_error_rad": 0.006,
+          "finger_opening_m": 0.046,
+          "fine_alignment_reached": false,
+          "tip_offset_before_correction_across_m": 0.011,
+          "tip_offset_before_correction_vertical_m": -0.0088
+        },
+        {
+          "block": "approach",
+          "passed": false,
+          "detail": "TCP did not reach the waypoint or requested orientation",
+          "tcp_error_m": 0.1299,
+          "rotation_error_rad": 0.001,
+          "finger_opening_m": 0.08
+        }
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "key": "2d313b9c94f32a3b513e",
+    "parent": 1,
+    "changes_mm": {
+      "insert_z": -2,
+      "grasp_x": -10
+    },
+    "score": {
+      "successes": 4,
+      "total": 6,
+      "success_rate": 0.6666666666666666,
+      "progress": 0.7999999999999999,
+      "failures": [
+        {
+          "block": "insert",
+          "passed": false,
+          "detail": "The gripper did not finish aligning the peg before the insertion budget ran out.",
+          "tcp_error_m": 0.1124,
+          "rotation_error_rad": 0.006,
+          "finger_opening_m": 0.0458,
+          "fine_alignment_reached": false,
+          "tip_offset_before_correction_across_m": 0.0099,
+          "tip_offset_before_correction_vertical_m": -0.014
+        },
+        {
+          "block": "approach",
+          "passed": false,
+          "detail": "TCP did not reach the waypoint or requested orientation",
+          "tcp_error_m": 0.1299,
+          "rotation_error_rad": 0.001,
+          "finger_opening_m": 0.08
+        }
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "key": "bf71ae7ebdc261a2639a",
+    "parent": 1,
+    "changes_mm": {
+      "insert_z": -2,
+      "grasp_x": -5
+    },
+    "score": {
+      "successes": 4,
+      "total": 6,
+      "success_rate": 0.6666666666666666,
+      "progress": 0.7999999999999999,
+      "failures": [
+        {
+          "block": "insert",
+          "passed": false,
+          "detail": "The gripper did not finish aligning the peg before the insertion budget ran out.",
+          "tcp_error_m": 0.118,
+          "rotation_error_rad": 0.006,
+          "finger_opening_m": 0.0459,
+          "fine_alignment_reached": false,
+          "tip_offset_before_correction_across_m": 0.011,
+          "tip_offset_before_correction_vertical_m": -0.009
+        },
+        {
+          "block": "approach",
+          "passed": false,
+          "detail": "TCP did not reach the waypoint or requested orientation",
+          "tcp_error_m": 0.1299,
+          "rotation_error_rad": 0.001,
+          "finger_opening_m": 0.08
+        }
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "key": "8573cbed719e3f827eaf",
+    "parent": 1,
+    "changes_mm": {
+      "insert_z": -2,
+      "grasp_x": 5
+    },
+    "score": {
+      "successes": 4,
+      "total": 6,
+      "success_rate": 0.6666666666666666,
+      "progress": 0.7999999999999999,
+      "failures": [
+        {
+          "block": "insert",
+          "passed": false,
+          "detail": "The gripper did not finish aligning the peg before the insertion budget ran out.",
+          "tcp_error_m": 0.1278,
+          "rotation_error_rad": 0.006,
+          "finger_opening_m": 0.0461,
+          "fine_alignment_reached": false,
+          "tip_offset_before_correction_across_m": 0.0111,
+          "tip_offset_before_correction_vertical_m": -0.0078
+        },
+        {
+          "block": "approach",
+          "passed": false,
+          "detail": "TCP did not reach the waypoint or requested orientation",
+          "tcp_error_m": 0.1299,
+          "rotation_error_rad": 0.001,
+          "finger_opening_m": 0.08
+        }
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "key": "c68cd5f0a4e1cfd167ea",
+    "parent": 1,
+    "changes_mm": {
+      "insert_z": -2,
+      "grasp_x": 10
+    },
+    "score": {
+      "successes": 4,
+      "total": 6,
+      "success_rate": 0.6666666666666666,
+      "progress": 0.7999999999999999,
+      "failures": [
+        {
+          "block": "insert",
+          "passed": false,
+          "detail": "The gripper did not finish aligning the peg before the insertion budget ran out.",
+          "tcp_error_m": 0.133,
+          "rotation_error_rad": 0.006,
+          "finger_opening_m": 0.0462,
+          "fine_alignment_reached": false,
+          "tip_offset_before_correction_across_m": 0.0121,
+          "tip_offset_before_correction_vertical_m": -0.0046
+        },
+        {
+          "block": "approach",
+          "passed": false,
+          "detail": "TCP did not reach the waypoint or requested orientation",
+          "tcp_error_m": 0.1299,
+          "rotation_error_rad": 0.001,
+          "finger_opening_m": 0.08
+        }
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "key": "a3b3e6b3bfcb6d1a1caf",
+    "parent": 1,
+    "changes_mm": {
+      "insert_z": -2,
+      "approach_z": -30
+    },
+    "score": {
+      "successes": 4,
+      "total": 6,
+      "success_rate": 0.6666666666666666,
+      "progress": 0.7999999999999999,
+      "failures": [
+        {
+          "block": "insert",
+          "passed": false,
+          "detail": "The gripper did not finish aligning the peg before the insertion budget ran out.",
+          "tcp_error_m": 0.1227,
+          "rotation_error_rad": 0.006,
+          "finger_opening_m": 0.0461,
+          "fine_alignment_reached": false,
+          "tip_offset_before_correction_across_m": 0.0117,
+          "tip_offset_before_correction_vertical_m": -0.0088
+        },
+        {
+          "block": "approach",
+          "passed": false,
+          "detail": "TCP did not reach the waypoint or requested orientation",
+          "tcp_error_m": 0.1302,
+          "rotation_error_rad": 0.002,
+          "finger_opening_m": 0.08
+        }
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "key": "7ccef9f4de933850ad03",
+    "parent": 1,
+    "changes_mm": {
+      "insert_z": -2,
+      "approach_z": -15
+    },
+    "score": {
+      "successes": 4,
+      "total": 6,
+      "success_rate": 0.6666666666666666,
+      "progress": 0.7999999999999999,
+      "failures": [
+        {
+          "block": "insert",
+          "passed": false,
+          "detail": "The gripper did not finish aligning the peg before the insertion budget ran out.",
+          "tcp_error_m": 0.1229,
+          "rotation_error_rad": 0.006,
+          "finger_opening_m": 0.046,
+          "fine_alignment_reached": false,
+          "tip_offset_before_correction_across_m": 0.0112,
+          "tip_offset_before_correction_vertical_m": -0.0088
+        },
+        {
+          "block": "approach",
+          "passed": false,
+          "detail": "TCP did not reach the waypoint or requested orientation",
+          "tcp_error_m": 0.13,
+          "rotation_error_rad": 0.001,
+          "finger_opening_m": 0.08
+        }
+      ]
+    }
+  },
+  {
+    "id": 11,
+    "key": "dffe2a31bb65e0645db3",
+    "parent": 1,
+    "changes_mm": {
+      "insert_z": -2,
+      "approach_z": 15
+    },
+    "score": {
+      "successes": 4,
+      "total": 6,
+      "success_rate": 0.6666666666666666,
+      "progress": 0.7999999999999999,
+      "failures": [
+        {
+          "block": "insert",
+          "passed": false,
+          "detail": "The gripper did not finish aligning the peg before the insertion budget ran out.",
+          "tcp_error_m": 0.1233,
+          "rotation_error_rad": 0.006,
+          "finger_opening_m": 0.046,
+          "fine_alignment_reached": false,
+          "tip_offset_before_correction_across_m": 0.0111,
+          "tip_offset_before_correction_vertical_m": -0.009
+        },
+        {
+          "block": "approach",
+          "passed": false,
+          "detail": "TCP did not reach the waypoint or requested orientation",
+          "tcp_error_m": 0.1297,
+          "rotation_error_rad": 0.001,
+          "finger_opening_m": 0.08
+        }
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "key": "10ee7969de206ef17375",
+    "parent": 1,
+    "changes_mm": {
+      "insert_z": -2,
+      "approach_z": 30
+    },
+    "score": {
+      "successes": 4,
+      "total": 6,
+      "success_rate": 0.6666666666666666,
+      "progress": 0.7999999999999999,
+      "failures": [
+        {
+          "block": "insert",
+          "passed": false,
+          "detail": "The gripper did not finish aligning the peg before the insertion budget ran out.",
+          "tcp_error_m": 0.1234,
+          "rotation_error_rad": 0.006,
+          "finger_opening_m": 0.046,
+          "fine_alignment_reached": false,
+          "tip_offset_before_correction_across_m": 0.0109,
+          "tip_offset_before_correction_vertical_m": -0.0095
+        },
+        {
+          "block": "approach",
+          "passed": false,
+          "detail": "TCP did not reach the waypoint or requested orientation",
+          "tcp_error_m": 0.1296,
+          "rotation_error_rad": 0.002,
+          "finger_opening_m": 0.08
+        }
+      ]
+    }
+  }
+]

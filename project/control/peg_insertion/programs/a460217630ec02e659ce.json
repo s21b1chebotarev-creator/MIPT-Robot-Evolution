@@ -1,0 +1,89 @@
+{
+  "approach": [
+    {
+      "anchor": "peg_tail",
+      "offset": [
+        0,
+        0,
+        0.09
+      ],
+      "grip": 1,
+      "steps": 12,
+      "yaw": 0
+    }
+  ],
+  "grasp": [
+    {
+      "anchor": "peg_tail",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "grip": 1,
+      "steps": 9,
+      "yaw": 0
+    },
+    {
+      "anchor": "peg_tail",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "grip": -1,
+      "steps": 7,
+      "yaw": 0
+    }
+  ],
+  "lift": [
+    {
+      "anchor": "peg_tail",
+      "offset": [
+        0,
+        0,
+        0.115
+      ],
+      "grip": -1,
+      "steps": 9,
+      "yaw": 0
+    }
+  ],
+  "align": [
+    {
+      "anchor": "pre_insert",
+      "offset": [
+        0,
+        0,
+        0.09
+      ],
+      "grip": -1,
+      "steps": 17,
+      "yaw": 0
+    },
+    {
+      "anchor": "pre_insert",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "grip": -1,
+      "steps": 10,
+      "yaw": 0
+    }
+  ],
+  "insert": [
+    {
+      "anchor": "insert",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "grip": -1,
+      "steps": 36,
+      "yaw": 0
+    }
+  ]
+}

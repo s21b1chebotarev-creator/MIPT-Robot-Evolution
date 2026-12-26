@@ -1,0 +1,80 @@
+{
+  "successes": 19,
+  "total": 24,
+  "success_rate": 0.7916666666666666,
+  "progress": 0.9583333333333334,
+  "failures": [
+    {
+      "block": "pull",
+      "passed": false,
+      "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+      "tcp_error_m": 0.0028,
+      "rotation_error_rad": 0.006,
+      "finger_opening_m": 0.0462,
+      "cube_travel_toward_robot_m": 0.0055
+    },
+    {
+      "block": "pull",
+      "passed": false,
+      "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+      "tcp_error_m": 0.003,
+      "rotation_error_rad": 0.006,
+      "finger_opening_m": 0.0462,
+      "cube_travel_toward_robot_m": 0.0092
+    },
+    {
+      "block": "pull",
+      "passed": false,
+      "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+      "tcp_error_m": 0.003,
+      "rotation_error_rad": 0.006,
+      "finger_opening_m": 0.0462,
+      "cube_travel_toward_robot_m": 0.0093
+    },
+    {
+      "block": "pull",
+      "passed": false,
+      "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+      "tcp_error_m": 0.0027,
+      "rotation_error_rad": 0.006,
+      "finger_opening_m": 0.0461,
+      "cube_travel_toward_robot_m": 0.0032
+    },
+    {
+      "block": "pull",
+      "passed": false,
+      "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+      "tcp_error_m": 0.0029,
+      "rotation_error_rad": 0.006,
+      "finger_opening_m": 0.0461,
+      "cube_travel_toward_robot_m": 0.0038
+    }
+  ],
+  "key": "421af68debb7cd57baee",
+  "outcomes": {
+    "900": false,
+    "901": true,
+    "902": false,
+    "903": false,
+    "904": true,
+    "905": false,
+    "906": true,
+    "907": true,
+    "908": true,
+    "909": true,
+    "910": true,
+    "911": true,
+    "912": true,
+    "913": true,
+    "914": true,
+    "915": true,
+    "916": true,
+    "917": true,
+    "918": true,
+    "919": true,
+    "920": true,
+    "921": false,
+    "922": true,
+    "923": true
+  }
+}

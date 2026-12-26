@@ -1,0 +1,314 @@
+{
+  "task": {
+    "name": "peg_insertion",
+    "env_id": "PegInsertionSide-v1",
+    "goal": "Grasp the white half of the peg, align the orange end with the opening, and insert it into the box sideways.",
+    "scene": "peg",
+    "max_steps": 100,
+    "anchors": {
+      "peg_tail": "Grasp position on the white half; orientation is inferred from the orange half",
+      "pre_insert": "TCP position for the tip just outside the estimated opening; local +X goes into the box",
+      "insert": "TCP position for the tip near the box center; local +X goes into the box"
+    },
+    "checks": {
+      "approach": "approach",
+      "grasp": "grip",
+      "lift": "grip",
+      "align": "target",
+      "insert": "success"
+    },
+    "camera": {
+      "eye": [
+        0.57,
+        -0.52,
+        0.39
+      ],
+      "target": [
+        0.0,
+        0.055,
+        0.045
+      ],
+      "size": 384,
+      "fov": 1.1,
+      "tip_view": {
+        "eye": [
+          0.01,
+          0.12,
+          0.66
+        ],
+        "target": [
+          0.0,
+          0.08,
+          0.04
+        ],
+        "size": 256,
+        "fov": 1.0
+      }
+    }
+  },
+  "initial": {
+    "approach": [
+      {
+        "anchor": "peg_tail",
+        "offset": [
+          0,
+          0,
+          0.09
+        ],
+        "grip": 1,
+        "steps": 12,
+        "yaw": 0
+      }
+    ],
+    "grasp": [
+      {
+        "anchor": "peg_tail",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "grip": 1,
+        "steps": 9,
+        "yaw": 0
+      },
+      {
+        "anchor": "peg_tail",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "grip": -1,
+        "steps": 7,
+        "yaw": 0
+      }
+    ],
+    "lift": [
+      {
+        "anchor": "peg_tail",
+        "offset": [
+          0,
+          0,
+          0.13
+        ],
+        "grip": -1,
+        "steps": 9,
+        "yaw": 0
+      }
+    ],
+    "align": [
+      {
+        "anchor": "pre_insert",
+        "offset": [
+          0,
+          0,
+          0.09
+        ],
+        "grip": -1,
+        "steps": 17,
+        "yaw": 0
+      },
+      {
+        "anchor": "pre_insert",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "grip": -1,
+        "steps": 10,
+        "yaw": 0
+      }
+    ],
+    "insert": [
+      {
+        "anchor": "insert",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "grip": -1,
+        "steps": 36,
+        "yaw": 0
+      }
+    ]
+  },
+  "menu": {
+    "align_mm": [
+      "insert",
+      [
+        0
+      ],
+      "align_mm",
+      [
+        3,
+        4,
+        5,
+        6
+      ]
+    ],
+    "advance_mm": [
+      "insert",
+      [
+        0
+      ],
+      "advance_mm",
+      [
+        8,
+        12,
+        15,
+        22
+      ]
+    ],
+    "probe_mm": [
+      "insert",
+      [
+        0
+      ],
+      "probe_mm",
+      [
+        1,
+        2,
+        3,
+        5
+      ]
+    ],
+    "insert_y": [
+      "insert",
+      [
+        0
+      ],
+      1,
+      [
+        -2,
+        -1,
+        1,
+        2
+      ]
+    ],
+    "insert_z": [
+      "insert",
+      [
+        0
+      ],
+      2,
+      [
+        -2,
+        -1,
+        1,
+        2
+      ]
+    ],
+    "stand_off": [
+      "align",
+      [
+        1
+      ],
+      0,
+      [
+        -20,
+        -10,
+        -5,
+        5
+      ]
+    ],
+    "grasp_x": [
+      "grasp",
+      [
+        0,
+        1
+      ],
+      0,
+      [
+        -10,
+        -5,
+        5,
+        10
+      ]
+    ],
+    "approach_z": [
+      "approach",
+      [
+        0
+      ],
+      2,
+      [
+        -30,
+        -15,
+        15,
+        30
+      ]
+    ],
+    "lift_z": [
+      "lift",
+      [
+        0
+      ],
+      2,
+      [
+        -30,
+        -15,
+        15,
+        30
+      ]
+    ]
+  },
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "rounds": 3,
+  "search": [
+    700,
+    701,
+    702,
+    703,
+    704,
+    705
+  ],
+  "validation": [
+    800,
+    801,
+    802,
+    803,
+    804,
+    805,
+    806,
+    807
+  ],
+  "test": [
+    900,
+    901,
+    902,
+    903,
+    904,
+    905,
+    906,
+    907,
+    908,
+    909,
+    910,
+    911,
+    912,
+    913,
+    914,
+    915,
+    916,
+    917,
+    918,
+    919,
+    920,
+    921,
+    922,
+    923
+  ],
+  "modes": [
+    "baseline",
+    "focused"
+  ],
+  "selector": "uniform",
+  "reuse": true
+}

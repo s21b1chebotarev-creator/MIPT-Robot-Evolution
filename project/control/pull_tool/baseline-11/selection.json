@@ -1,0 +1,66 @@
+{
+  "winner": {
+    "id": 2,
+    "key": "e267aa9fb9ed5a2f4a3d",
+    "parent": 0,
+    "changes_mm": {
+      "hook_x": 4
+    },
+    "score": {
+      "successes": 5,
+      "total": 6,
+      "success_rate": 0.8333333333333334,
+      "progress": 0.9666666666666667,
+      "failures": [
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.0006,
+          "rotation_error_rad": 0.002,
+          "finger_opening_m": 0.0461,
+          "cube_travel_toward_robot_m": -0.1003
+        }
+      ]
+    },
+    "validation": {
+      "successes": 6,
+      "total": 8,
+      "success_rate": 0.75,
+      "progress": 0.9249999999999999,
+      "failures": [
+        {
+          "block": "position_hook",
+          "passed": false,
+          "detail": "TCP did not reach the waypoint or requested orientation",
+          "tcp_error_m": 0.0978,
+          "rotation_error_rad": 0.008,
+          "finger_opening_m": 0.0462
+        },
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.0023,
+          "rotation_error_rad": 0.005,
+          "finger_opening_m": 0.0462,
+          "cube_travel_toward_robot_m": -0.0014
+        }
+      ]
+    },
+    "round": 1
+  },
+  "seed": 11,
+  "mode": "baseline",
+  "elapsed_s": 18.156,
+  "new_episodes": 32,
+  "choices": [
+    "hook_x",
+    "pull_x",
+    "approach_z"
+  ],
+  "mutations": 12,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "model_seconds": 0.0
+}

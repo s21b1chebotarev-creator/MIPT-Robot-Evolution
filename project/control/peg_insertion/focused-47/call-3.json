@@ -1,0 +1,18 @@
+{
+  "text": "\"advance_mm\"",
+  "selector": "uniform",
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "duration_s": 0.0,
+  "prompt": "Insert peg. align_mm: tolerance before feeding; advance_mm: feed step; probe_mm: circular recovery when jammed; stand_off: approach distance. Select one parameter for a four-value sweep. Success 5/6. Current overrides in mm: {'align_mm': 3}. TCP did not reach the waypoint or requested orientation Choices: probe_mm, insert_y, lift_z, grasp_x, insert_z, advance_mm, stand_off",
+  "seed": 1133040875,
+  "eligible": [
+    "probe_mm",
+    "insert_y",
+    "lift_z",
+    "grasp_x",
+    "insert_z",
+    "advance_mm",
+    "stand_off"
+  ]
+}

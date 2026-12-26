@@ -1,0 +1,98 @@
+{
+  "successes": 17,
+  "total": 24,
+  "success_rate": 0.7083333333333334,
+  "progress": 0.9416666666666668,
+  "failures": [
+    {
+      "block": "pull",
+      "passed": false,
+      "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+      "tcp_error_m": 0.0027,
+      "rotation_error_rad": 0.006,
+      "finger_opening_m": 0.0461,
+      "cube_travel_toward_robot_m": 0.0068
+    },
+    {
+      "block": "pull",
+      "passed": false,
+      "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+      "tcp_error_m": 0.0029,
+      "rotation_error_rad": 0.006,
+      "finger_opening_m": 0.0463,
+      "cube_travel_toward_robot_m": 0.0034
+    },
+    {
+      "block": "pull",
+      "passed": false,
+      "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+      "tcp_error_m": 0.0027,
+      "rotation_error_rad": 0.006,
+      "finger_opening_m": 0.0461,
+      "cube_travel_toward_robot_m": 0.0089
+    },
+    {
+      "block": "pull",
+      "passed": false,
+      "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+      "tcp_error_m": 0.0031,
+      "rotation_error_rad": 0.006,
+      "finger_opening_m": 0.0462,
+      "cube_travel_toward_robot_m": 0.0069
+    },
+    {
+      "block": "pull",
+      "passed": false,
+      "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+      "tcp_error_m": 0.0025,
+      "rotation_error_rad": 0.005,
+      "finger_opening_m": 0.0464,
+      "cube_travel_toward_robot_m": 0.006
+    },
+    {
+      "block": "pull",
+      "passed": false,
+      "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+      "tcp_error_m": 0.0023,
+      "rotation_error_rad": 0.005,
+      "finger_opening_m": 0.0461,
+      "cube_travel_toward_robot_m": 0.0077
+    },
+    {
+      "block": "pull",
+      "passed": false,
+      "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+      "tcp_error_m": 0.0029,
+      "rotation_error_rad": 0.006,
+      "finger_opening_m": 0.0462,
+      "cube_travel_toward_robot_m": 0.0065
+    }
+  ],
+  "key": "6176a9c757b347b1b9de",
+  "outcomes": {
+    "900": false,
+    "901": true,
+    "902": true,
+    "903": false,
+    "904": true,
+    "905": false,
+    "906": false,
+    "907": false,
+    "908": true,
+    "909": true,
+    "910": false,
+    "911": true,
+    "912": true,
+    "913": true,
+    "914": true,
+    "915": true,
+    "916": true,
+    "917": true,
+    "918": true,
+    "919": true,
+    "920": true,
+    "921": false,
+    "922": true,
+    "923": true
+  }
+}

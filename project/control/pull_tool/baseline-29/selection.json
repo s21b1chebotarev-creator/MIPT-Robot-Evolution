@@ -1,0 +1,85 @@
+{
+  "winner": {
+    "id": 7,
+    "key": "421af68debb7cd57baee",
+    "parent": 1,
+    "changes_mm": {
+      "pull_y": -24,
+      "hook_y": 8
+    },
+    "score": {
+      "successes": 5,
+      "total": 6,
+      "success_rate": 0.8333333333333334,
+      "progress": 0.9666666666666667,
+      "failures": [
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.0006,
+          "rotation_error_rad": 0.002,
+          "finger_opening_m": 0.0461,
+          "cube_travel_toward_robot_m": -0.0959
+        }
+      ]
+    },
+    "validation": {
+      "successes": 4,
+      "total": 8,
+      "success_rate": 0.5,
+      "progress": 0.875,
+      "failures": [
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.0023,
+          "rotation_error_rad": 0.005,
+          "finger_opening_m": 0.0461,
+          "cube_travel_toward_robot_m": 0.0025
+        },
+        {
+          "block": "position_hook",
+          "passed": false,
+          "detail": "TCP did not reach the waypoint or requested orientation",
+          "tcp_error_m": 0.0579,
+          "rotation_error_rad": 0.007,
+          "finger_opening_m": 0.0464
+        },
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.003,
+          "rotation_error_rad": 0.006,
+          "finger_opening_m": 0.0461,
+          "cube_travel_toward_robot_m": 0.0055
+        },
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.0027,
+          "rotation_error_rad": 0.005,
+          "finger_opening_m": 0.0463,
+          "cube_travel_toward_robot_m": -0.0113
+        }
+      ]
+    },
+    "round": 2
+  },
+  "seed": 29,
+  "mode": "baseline",
+  "elapsed_s": 51.499,
+  "new_episodes": 88,
+  "choices": [
+    "pull_y",
+    "hook_y",
+    "hook_z"
+  ],
+  "mutations": 12,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "model_seconds": 0.0
+}

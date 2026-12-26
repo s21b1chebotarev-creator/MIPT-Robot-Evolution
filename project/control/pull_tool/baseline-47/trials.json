@@ -1,0 +1,513 @@
+[
+  {
+    "id": 0,
+    "key": "6176a9c757b347b1b9de",
+    "parent": null,
+    "changes_mm": {},
+    "score": {
+      "successes": 2,
+      "total": 6,
+      "success_rate": 0.3333333333333333,
+      "progress": 0.8666666666666667,
+      "failures": [
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.002,
+          "rotation_error_rad": 0.005,
+          "finger_opening_m": 0.0461,
+          "cube_travel_toward_robot_m": 0.0084
+        },
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.0006,
+          "rotation_error_rad": 0.002,
+          "finger_opening_m": 0.0462,
+          "cube_travel_toward_robot_m": -0.0959
+        },
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.0023,
+          "rotation_error_rad": 0.005,
+          "finger_opening_m": 0.0461,
+          "cube_travel_toward_robot_m": 0.0044
+        },
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.0021,
+          "rotation_error_rad": 0.004,
+          "finger_opening_m": 0.0461,
+          "cube_travel_toward_robot_m": 0.0041
+        }
+      ]
+    }
+  },
+  {
+    "id": 1,
+    "key": "d3279347da0749742eb6",
+    "parent": 0,
+    "changes_mm": {
+      "hook_y": -16
+    },
+    "score": {
+      "successes": 4,
+      "total": 6,
+      "success_rate": 0.6666666666666666,
+      "progress": 0.9333333333333332,
+      "failures": [
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.0009,
+          "rotation_error_rad": 0.002,
+          "finger_opening_m": 0.0461,
+          "cube_travel_toward_robot_m": -0.0957
+        },
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.0032,
+          "rotation_error_rad": 0.006,
+          "finger_opening_m": 0.0461,
+          "cube_travel_toward_robot_m": 0.0041
+        }
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "key": "34050b5c42d2cb199e97",
+    "parent": 0,
+    "changes_mm": {
+      "hook_y": -8
+    },
+    "score": {
+      "successes": 3,
+      "total": 6,
+      "success_rate": 0.5,
+      "progress": 0.8999999999999999,
+      "failures": [
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.0007,
+          "rotation_error_rad": 0.002,
+          "finger_opening_m": 0.0461,
+          "cube_travel_toward_robot_m": -0.0959
+        },
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.0022,
+          "rotation_error_rad": 0.005,
+          "finger_opening_m": 0.0462,
+          "cube_travel_toward_robot_m": 0.0054
+        },
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.0032,
+          "rotation_error_rad": 0.006,
+          "finger_opening_m": 0.0461,
+          "cube_travel_toward_robot_m": 0.0026
+        }
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "key": "5c43dd772a2461f56931",
+    "parent": 0,
+    "changes_mm": {
+      "hook_y": 8
+    },
+    "score": {
+      "successes": 5,
+      "total": 6,
+      "success_rate": 0.8333333333333334,
+      "progress": 0.9666666666666667,
+      "failures": [
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.0006,
+          "rotation_error_rad": 0.002,
+          "finger_opening_m": 0.0461,
+          "cube_travel_toward_robot_m": -0.0961
+        }
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "key": "9ba8d829fc8e9b58ee37",
+    "parent": 0,
+    "changes_mm": {
+      "hook_y": 16
+    },
+    "score": {
+      "successes": 4,
+      "total": 6,
+      "success_rate": 0.6666666666666666,
+      "progress": 0.9333333333333332,
+      "failures": [
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.0029,
+          "rotation_error_rad": 0.006,
+          "finger_opening_m": 0.0462,
+          "cube_travel_toward_robot_m": -0.0001
+        },
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.0002,
+          "rotation_error_rad": 0.001,
+          "finger_opening_m": 0.0462,
+          "cube_travel_toward_robot_m": -0.0969
+        }
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "key": "9b4751469d3714a8d838",
+    "parent": 3,
+    "changes_mm": {
+      "hook_y": 8,
+      "pull_x": -40
+    },
+    "score": {
+      "successes": 5,
+      "total": 6,
+      "success_rate": 0.8333333333333334,
+      "progress": 0.9666666666666667,
+      "failures": [
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.0005,
+          "rotation_error_rad": 0.002,
+          "finger_opening_m": 0.0461,
+          "cube_travel_toward_robot_m": -0.0961
+        }
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "key": "8f0b7e120867464b506d",
+    "parent": 3,
+    "changes_mm": {
+      "hook_y": 8,
+      "pull_x": -20
+    },
+    "score": {
+      "successes": 5,
+      "total": 6,
+      "success_rate": 0.8333333333333334,
+      "progress": 0.9666666666666667,
+      "failures": [
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.0006,
+          "rotation_error_rad": 0.002,
+          "finger_opening_m": 0.0461,
+          "cube_travel_toward_robot_m": -0.0961
+        }
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "key": "7955bdd3d48e86dfba45",
+    "parent": 3,
+    "changes_mm": {
+      "hook_y": 8,
+      "pull_x": 20
+    },
+    "score": {
+      "successes": 5,
+      "total": 6,
+      "success_rate": 0.8333333333333334,
+      "progress": 0.9666666666666667,
+      "failures": [
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.0007,
+          "rotation_error_rad": 0.002,
+          "finger_opening_m": 0.0461,
+          "cube_travel_toward_robot_m": -0.0961
+        }
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "key": "2fa183d8edeaf76f82cd",
+    "parent": 3,
+    "changes_mm": {
+      "hook_y": 8,
+      "pull_x": 40
+    },
+    "score": {
+      "successes": 4,
+      "total": 6,
+      "success_rate": 0.6666666666666666,
+      "progress": 0.9333333333333332,
+      "failures": [
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.0007,
+          "rotation_error_rad": 0.002,
+          "finger_opening_m": 0.0461,
+          "cube_travel_toward_robot_m": -0.0961
+        },
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Task remained incomplete after this block",
+          "tcp_error_m": 0.0027,
+          "rotation_error_rad": 0.005,
+          "finger_opening_m": 0.0461,
+          "cube_travel_toward_robot_m": 0.2367
+        }
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "key": "80de8f49b4389ef446b7",
+    "parent": 3,
+    "changes_mm": {
+      "hook_y": 8,
+      "grasp_x": -12
+    },
+    "score": {
+      "successes": 3,
+      "total": 6,
+      "success_rate": 0.5,
+      "progress": 0.8999999999999999,
+      "failures": [
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.0007,
+          "rotation_error_rad": 0.002,
+          "finger_opening_m": 0.0461,
+          "cube_travel_toward_robot_m": -0.1078
+        },
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.0004,
+          "rotation_error_rad": 0.001,
+          "finger_opening_m": 0.0461,
+          "cube_travel_toward_robot_m": -0.1076
+        },
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.0006,
+          "rotation_error_rad": 0.001,
+          "finger_opening_m": 0.0462,
+          "cube_travel_toward_robot_m": -0.1116
+        }
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "key": "ecb3db07e8f75d291ed8",
+    "parent": 3,
+    "changes_mm": {
+      "hook_y": 8,
+      "grasp_x": -6
+    },
+    "score": {
+      "successes": 4,
+      "total": 6,
+      "success_rate": 0.6666666666666666,
+      "progress": 0.9333333333333332,
+      "failures": [
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.0005,
+          "rotation_error_rad": 0.001,
+          "finger_opening_m": 0.0461,
+          "cube_travel_toward_robot_m": -0.102
+        },
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.0003,
+          "rotation_error_rad": 0.001,
+          "finger_opening_m": 0.0461,
+          "cube_travel_toward_robot_m": -0.1017
+        }
+      ]
+    }
+  },
+  {
+    "id": 11,
+    "key": "45490f414a55ef8fbb03",
+    "parent": 3,
+    "changes_mm": {
+      "hook_y": 8,
+      "grasp_x": 6
+    },
+    "score": {
+      "successes": 1,
+      "total": 6,
+      "success_rate": 0.16666666666666666,
+      "progress": 0.8333333333333334,
+      "failures": [
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.0028,
+          "rotation_error_rad": 0.006,
+          "finger_opening_m": 0.0461,
+          "cube_travel_toward_robot_m": 0.0035
+        },
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.002,
+          "rotation_error_rad": 0.005,
+          "finger_opening_m": 0.0461,
+          "cube_travel_toward_robot_m": 0.0072
+        },
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.0025,
+          "rotation_error_rad": 0.005,
+          "finger_opening_m": 0.0461,
+          "cube_travel_toward_robot_m": 0.0075
+        },
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.0023,
+          "rotation_error_rad": 0.005,
+          "finger_opening_m": 0.0464,
+          "cube_travel_toward_robot_m": 0.0047
+        },
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.0031,
+          "rotation_error_rad": 0.006,
+          "finger_opening_m": 0.0462,
+          "cube_travel_toward_robot_m": 0.0063
+        }
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "key": "c4ddc75285cce641a68a",
+    "parent": 3,
+    "changes_mm": {
+      "hook_y": 8,
+      "grasp_x": 12
+    },
+    "score": {
+      "successes": 0,
+      "total": 6,
+      "success_rate": 0.0,
+      "progress": 0.7999999999999999,
+      "failures": [
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.0028,
+          "rotation_error_rad": 0.006,
+          "finger_opening_m": 0.0462,
+          "cube_travel_toward_robot_m": 0.0027
+        },
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.0019,
+          "rotation_error_rad": 0.005,
+          "finger_opening_m": 0.0462,
+          "cube_travel_toward_robot_m": 0.0061
+        },
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.0032,
+          "rotation_error_rad": 0.006,
+          "finger_opening_m": 0.0462,
+          "cube_travel_toward_robot_m": 0.0046
+        },
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.0025,
+          "rotation_error_rad": 0.005,
+          "finger_opening_m": 0.0462,
+          "cube_travel_toward_robot_m": 0.0021
+        },
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.0022,
+          "rotation_error_rad": 0.005,
+          "finger_opening_m": 0.0461,
+          "cube_travel_toward_robot_m": 0.0102
+        },
+        {
+          "block": "pull",
+          "passed": false,
+          "detail": "Camera saw little cube motion during the pull; inspect hook placement",
+          "tcp_error_m": 0.0028,
+          "rotation_error_rad": 0.005,
+          "finger_opening_m": 0.0462,
+          "cube_travel_toward_robot_m": 0.001
+        }
+      ]
+    }
+  }
+]

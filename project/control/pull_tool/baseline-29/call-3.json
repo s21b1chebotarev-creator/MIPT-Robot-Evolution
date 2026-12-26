@@ -1,0 +1,17 @@
+{
+  "text": "\"hook_z\"",
+  "selector": "uniform",
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "duration_s": 0.0,
+  "prompt": "Get hook beyond cube, pull it towards robot. X points away, Z up. Select one parameter for a four-value sweep. Success 5/6. Current overrides in mm: {'pull_y': -24, 'hook_y': 8}.  Choices: lift_z, hook_z, approach_z, pull_x, grasp_x, hook_x",
+  "seed": 856166158,
+  "eligible": [
+    "lift_z",
+    "hook_z",
+    "approach_z",
+    "pull_x",
+    "grasp_x",
+    "hook_x"
+  ]
+}
